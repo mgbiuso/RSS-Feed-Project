@@ -1,0 +1,97 @@
+{
+ "month": 11,
+ "day": 29,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 274,
+  "items": [
+   {
+    "year": 2021,
+    "text": "Marlins trade Kyle Nicolas, Connor Scott and Zach Thompson to the Pirates for Jacob Stallings",
+    "star": false
+   },
+   {
+    "year": 2005,
+    "text": "Billy Wagner signs with the Mets",
+    "star": true
+   },
+   {
+    "year": 1976,
+    "text": "Reggie Jackson signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 1971,
+    "text": "Reds trade Lee May, Tommy Helms and Jimmy Stewart to the Astros for Joe Morgan, Denis Menke, Jack Billingham, Cesar Geronimo and Ed Armbrister",
+    "star": true
+   },
+   {
+    "year": 1971,
+    "text": "Giants trade Gaylord Perry and Frank Duffy to the Indians for Sam McDowell",
+    "star": true
+   },
+   {
+    "year": 1967,
+    "text": "White Sox trade Don Buford, Bruce Howard and Roger Nelson to the Orioles for Luis Aparicio, Russ Snyder and John Matias",
+    "star": true
+   },
+   {
+    "year": 1966,
+    "text": "Cubs trade Chris Krug and Wayne Schurr to the Angels for Mike White and Donald Furnald",
+    "star": false
+   },
+   {
+    "year": 1932,
+    "text": "Giants release Waite Hoyt",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "5",
+    "note": "most in 2010 (3)"
+   },
+   {
+    "label": "Trades made",
+    "value": "67",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "116",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1965",
+    "note": "32 transactions"
+   }
+  ],
+  "years": [
+   1887,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
