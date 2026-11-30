@@ -1,0 +1,97 @@
+{
+ "month": 11,
+ "day": 30,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 508,
+  "items": [
+   {
+    "year": 2012,
+    "text": "Mariano Rivera signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 2000,
+    "text": "Mariners buy Ichiro Suzuki",
+    "star": true
+   },
+   {
+    "year": 1972,
+    "text": "Cubs trade Bill Hands, Joe Decker and Bob Maneely to the Twins for Dave LaRoche",
+    "star": false
+   },
+   {
+    "year": 1972,
+    "text": "Phillies trade Ken Sanders, Ken Reynolds and Joe Lis to the Twins for Cesar Tovar",
+    "star": false
+   },
+   {
+    "year": 1970,
+    "text": "Braves trade Hal Breeden to the Cubs for Hoyt Wilhelm",
+    "star": true
+   },
+   {
+    "year": 1970,
+    "text": "Cubs trade Pat Jacquez, Dave Lemonds and Roe Skidmore to the White Sox for Jose Ortiz and Ossie Blanco",
+    "star": false
+   },
+   {
+    "year": 1962,
+    "text": "Braves trade Jim Bolger, Don Nottebart and Connie Grob to the Colts for Norm Larker",
+    "star": false
+   },
+   {
+    "year": 1961,
+    "text": "White Sox trade Billy Pierce and Don Larsen to the Giants for Eddie Fisher, Dom Zanni and Bob Farley",
+    "star": false
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "124",
+    "note": "most in 2018 (42)"
+   },
+   {
+    "label": "Trades made",
+    "value": "121",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "131",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2012",
+    "note": "52 transactions"
+   }
+  ],
+  "years": [
+   1885,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
