@@ -1,0 +1,97 @@
+{
+ "month": 12,
+ "day": 2,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 777,
+  "items": [
+   {
+    "year": 2009,
+    "text": "Billy Wagner signs with the Braves",
+    "star": true
+   },
+   {
+    "year": 2002,
+    "text": "Jim Thome signs with the Phillies",
+    "star": true
+   },
+   {
+    "year": 1995,
+    "text": "Fred McGriff signs with the Braves",
+    "star": true
+   },
+   {
+    "year": 1993,
+    "text": "Harold Baines signs with the Orioles",
+    "star": true
+   },
+   {
+    "year": 1993,
+    "text": "Eddie Murray signs with the Indians",
+    "star": true
+   },
+   {
+    "year": 1992,
+    "text": "Alan Trammell signs with the Tigers",
+    "star": true
+   },
+   {
+    "year": 1971,
+    "text": "Dodgers trade Doyle Alexander, Bob O'Brien, Sergio Robles and Royle Stillman to the Orioles for Frank Robinson and Pete Richert",
+    "star": true
+   },
+   {
+    "year": 1971,
+    "text": "Dodgers trade Dick Allen to the White Sox for Tommy John and Steve Huntz",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "316",
+    "note": "most in 2020 (56)"
+   },
+   {
+    "label": "Trades made",
+    "value": "160",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "145",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2019",
+    "note": "68 transactions"
+   }
+  ],
+  "years": [
+   1898,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}

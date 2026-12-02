@@ -1,0 +1,865 @@
+{
+ "month": 12,
+ "day": 2,
+ "stories": [
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1941",
+   "text": "The New York Giants name future Hall-of-Fame slugger Mel Ott as their new manager. \"Master Melvin,\" 32, is still in the prime of his playing career as the Giants' everyday right-fielder and eight-time National League All-Star; he'll lead the NL in home runs in 1942.",
+   "links": [
+    "New York Giants (baseball)",
+    "National Baseball Hall of Fame and Museum",
+    "Mel Ott"
+   ],
+   "score": 52.0,
+   "abouts": [
+    "National Baseball Hall of Fame and Museum",
+    "Mel Ott",
+    "New York Giants (baseball)"
+   ],
+   "about": "National Baseball Hall of Fame and Museum",
+   "key": "1b1739cf00508ed5",
+   "headline": "The New York Giants Name Future Hall-of-Fame Slugger Mel Ott",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mel_Ott.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mel_Ott.jpg",
+    "alt": "American baseball player and manager (1909–1958)",
+    "source": "wikipedia",
+    "of": "Mel Ott",
+    "w": 472,
+    "h": 610
+   },
+   "extract": "The National Baseball Hall of Fame and Museum, often simply referred to as \"Cooperstown\", is a history museum and hall of fame located in Cooperstown, New York, operated by a private foundation. It serves as the central collection and gathering space for the history of baseball in the United States displaying…",
+   "page": "https://en.wikipedia.org/wiki/National_Baseball_Hall_of_Fame_and_Museum",
+   "lead": true
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2010",
+   "text": "On December 2, 2010, the Angels signed former Mets reliever Hisanori Takahashi in their first move of the offseason.",
+   "links": [
+    "2011 Los Angeles Angels season"
+   ],
+   "about": "2011 Los Angeles Angels season",
+   "score": 22.463801945134186,
+   "abouts": [
+    "2011 Los Angeles Angels season"
+   ],
+   "key": "f8a3331311f0c62f",
+   "headline": "The Angels Signed Former Mets Reliever Hisanori Takahashi",
+   "image": null,
+   "extract": "The 2011 Los Angeles Angels season was the franchise's 51st season and 46th in Anaheim. The Angels began the season following a disappointing 2010 campaign where they missed the postseason for the first time since 2006, after winning the American League West three times in a row from 2007 to 2009. During the 2011…",
+   "page": "https://en.wikipedia.org/wiki/2011_Los_Angeles_Angels_season"
+  },
+  {
+   "src": "yearpage",
+   "kind": "death",
+   "year": "2010",
+   "text": "Ron Santo, 70, nine-time National League All-Star third baseman and one of the greatest players in Chicago Cubs history (1960–1973), then a beloved broadcaster for the team; selected posthumously to Baseball Hall of Fame in 2012.",
+   "links": [
+    "Ron Santo"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Ron Santo"
+   ],
+   "about": "Ron Santo",
+   "key": "746d31874f1b5c12",
+   "headline": "Ron Santo, 70, Nine-Time National League All-Star Third Baseman",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ron_Santo_1961.JPG",
+    "credit": "Photographer-Matt Giblin Photography, St. Louis. While this was at",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ron_Santo_1961.JPG",
+    "alt": "American baseball player (1940–2010)",
+    "source": "wikipedia",
+    "of": "Ron Santo",
+    "w": 773,
+    "h": 898
+   },
+   "extract": "Ronald Edward Santo was an American Major League Baseball (MLB) third baseman who played for the Chicago Cubs from 1960 through 1973 and the Chicago White Sox in 1974. In 1990, Santo became a member of the Cubs broadcasting team providing commentary for Cubs games on WGN radio and remained at that position until his…",
+   "page": "https://en.wikipedia.org/wiki/Ron_Santo"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2009",
+   "text": "Michael Weiner is confirmed as the new executive director of the MLB Players Association, succeeding Donald Fehr, who had held the position since 1983.",
+   "links": [
+    "Major League Baseball Players Association"
+   ],
+   "score": 10.0,
+   "abouts": [
+    "Major League Baseball Players Association"
+   ],
+   "about": "Major League Baseball Players Association",
+   "key": "93cc2a2c974d8a1b",
+   "headline": "Michael Weiner Is Confirmed as the New Executive Director of the MLB",
+   "image": null,
+   "extract": "The Major League Baseball Players Association (MLBPA) is the labor union representing all current Major League Baseball (MLB) and Minor League Baseball (MiLB) players. All players, managers, coaches, and athletic trainers who hold or have held a signed contract with a Major League club are eligible for membership in…",
+   "page": "https://en.wikipedia.org/wiki/Major_League_Baseball_Players_Association"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2008",
+   "text": "On December 2, 2008, Chuck Greenberg sold the Altoona Curve back to original owner and Altoona native Bob Lozinak.",
+   "links": [
+    "Altoona Curve"
+   ],
+   "about": "Altoona Curve",
+   "score": 10.0,
+   "abouts": [
+    "Altoona Curve"
+   ],
+   "key": "f191bcb5a6256023",
+   "headline": "Chuck Greenberg Sold the Altoona Curve Back to Original Owner",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Altoona_Curve_cap.PNG",
+    "credit": "Unknown",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Altoona_Curve_cap.PNG",
+    "alt": "Altoona Curve",
+    "source": "commons",
+    "of": "Altoona Curve",
+    "w": 248,
+    "h": 248
+   },
+   "extract": "The Altoona Curve are a Minor League Baseball team based in Altoona, Pennsylvania. They are named after the nearby Horseshoe Curve, and the name also alludes to the curveball, a type of pitch. The team plays in the Eastern League and is the Double-A affiliate of the Pittsburgh Pirates. The Curve play in Peoples…",
+   "page": "https://en.wikipedia.org/wiki/Altoona_Curve"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2002",
+   "text": "On December 2, 2002, the Dodgers traded Karros and Mark Grudzielanek to the Chicago Cubs in exchange for Todd Hundley and Chad Hermansen.",
+   "links": [
+    "Eric Karros"
+   ],
+   "about": "Eric Karros",
+   "score": 25.0,
+   "abouts": [
+    "Eric Karros"
+   ],
+   "key": "fc71f01bc3400679",
+   "headline": "The Dodgers Traded Karros and Mark Grudzielanek to the Chicago Cubs",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Eric_Karros_talks_Houston%27s_pitching%2C_Pedroia%27s_return_and_Machado_trade_options_-_MLB_WHIPAROUND.png",
+    "credit": "FOX Sports",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eric_Karros_talks_Houston%27s_pitching,_Pedroia%27s_return_and_Machado_trade_options_-_MLB_WHIPAROUND.png",
+    "alt": "American baseball player and commentator (born 1967)",
+    "source": "wikipedia",
+    "of": "Eric Karros",
+    "w": 724,
+    "h": 736
+   },
+   "extract": "Eric Peter Karros is an American former professional baseball first baseman who played 14 seasons in Major League Baseball (MLB), primarily with the Los Angeles Dodgers. He was the National League Rookie of the Year in 1992 and won a Silver Slugger Award in 1995. Karros currently works as a sportscaster, covering the…",
+   "page": "https://en.wikipedia.org/wiki/Eric_Karros"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1980",
+   "text": "The California Angels sign left-hander Geoff Zahn, granted free agency from the Minnesota Twins on October 23.",
+   "links": [
+    "California Angels",
+    "Geoff Zahn",
+    "Minnesota Twins"
+   ],
+   "score": 10.0,
+   "abouts": [
+    "Geoff Zahn",
+    "California Angels",
+    "Minnesota Twins"
+   ],
+   "about": "Geoff Zahn",
+   "key": "7283a075b0511043",
+   "headline": "The California Angels Sign Left-Hander Geoff Zahn",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/1980_Minnesota_Twins_Postcards_Geoff_Zahn.jpg",
+    "credit": "Minnesota Twins",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1980_Minnesota_Twins_Postcards_Geoff_Zahn.jpg",
+    "alt": "American baseball player (born 1945)",
+    "source": "wikipedia",
+    "of": "Geoff Zahn",
+    "w": 316,
+    "h": 500
+   },
+   "extract": "Geoffrey Clayton Zahn is an American former professional baseball pitcher. He pitched thirteen seasons in Major League Baseball from 1973 to 1985. In his career, he had a Win–loss record of 111–109, an earned run average of 3.74, and 705 strikeouts.",
+   "page": "https://en.wikipedia.org/wiki/Geoff_Zahn"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1974",
+   "text": "The Boston Red Sox trade speedy outfielder Tommy Harper to the California Angels for infielder Bob Heise. With the Red Sox' surplus of outfielders, the trade helps pave the way for the 1975 debuts of rookies Jim Rice and Fred Lynn.",
+   "links": [
+    "Boston Red Sox",
+    "Tommy Harper",
+    "Los Angeles Angels"
+   ],
+   "score": 25.0,
+   "abouts": [
+    "Tommy Harper",
+    "Boston Red Sox",
+    "Los Angeles Angels"
+   ],
+   "about": "Tommy Harper",
+   "key": "6eb697d930409ab6",
+   "headline": "The Boston Red Sox Trade Speedy Outfielder Tommy Harper",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/1974_Boston_Red_Sox_Yearbook_Cards_Tommy_Harper_%28cropped%29.jpg",
+    "credit": "Boston Red Sox",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1974_Boston_Red_Sox_Yearbook_Cards_Tommy_Harper_(cropped).jpg",
+    "alt": "American baseball player (born 1940)",
+    "source": "wikipedia",
+    "of": "Tommy Harper",
+    "w": 230,
+    "h": 314
+   },
+   "extract": "Tommy Harper is an American former professional baseball outfielder, third baseman and second baseman. He played in Major League Baseball (MLB) for seven different franchises from 1962 to 1976, including six seasons with the Cincinnati Reds and three seasons each with the Milwaukee Brewers and the Boston Red Sox. He…",
+   "page": "https://en.wikipedia.org/wiki/Tommy_Harper"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1971",
+   "text": "Eight trades are announced today during the 1971 Winter Meetings, including:",
+   "links": [],
+   "score": 25.0,
+   "abouts": [],
+   "about": null,
+   "key": "6f4643e7eb32a517",
+   "headline": "Eight Trades Are Announced Today During the 1971 Winter Meetings",
+   "image": null,
+   "extract": "",
+   "page": ""
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1971",
+   "text": "Robinson was traded along with Pete Richert from the Orioles to the Los Angeles Dodgers for Doyle Alexander, Bob O'Brien, Sergio Robles and Royle Stillman at the Winter Meetings on December 2, 1971.",
+   "links": [
+    "Frank Robinson"
+   ],
+   "about": "Frank Robinson",
+   "score": 25.0,
+   "abouts": [
+    "Frank Robinson"
+   ],
+   "key": "e80ab5ba97cc51fb",
+   "headline": "Robinson Was Traded Along With Pete Richert From the Orioles",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Frank_Robinson_1961.jpg/960px-Frank_Robinson_1961.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Frank_Robinson_1961.jpg",
+    "alt": "American baseball player and manager (1935–2019)",
+    "source": "wikipedia",
+    "of": "Frank Robinson",
+    "w": 2000,
+    "h": 2465
+   },
+   "extract": "Frank Robinson, nicknamed \"the Judge\", was an American professional baseball outfielder and manager in Major League Baseball (MLB) who played for five teams over 21 seasons: the Cincinnati Reds (1956–1965), Baltimore Orioles (1966–1971), Los Angeles Dodgers (1972), California Angels (1973–1974), and Cleveland Indians…",
+   "page": "https://en.wikipedia.org/wiki/Frank_Robinson"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1970",
+   "text": "The Kansas City Royals acquire shortstop Freddie Patek, pitcher Bruce Dal Canton and catcher Jerry May from the Pittsburgh Pirates for fire-balling pitcher Bob Johnson, catcher Jim Campanis and shortstop Jackie Hernández. The 5 ft Patek will hold down Kansas City's shortstop job for nine years and be selected to three American League All-Star teams.",
+   "links": [
+    "Kansas City Royals",
+    "Freddie Patek",
+    "Bruce Dal Canton"
+   ],
+   "score": 32.0,
+   "abouts": [
+    "Freddie Patek",
+    "Bruce Dal Canton",
+    "Kansas City Royals"
+   ],
+   "about": "Freddie Patek",
+   "key": "339937bbf5ddf84b",
+   "headline": "The Kansas City Royals Acquire Shortstop Freddie Patek",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fred_Patek_Kansas_City_Royals.jpg",
+    "credit": "Kansas City Royals",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fred_Patek_Kansas_City_Royals.jpg",
+    "alt": "American baseball player (born 1944)",
+    "source": "wikipedia",
+    "of": "Freddie Patek",
+    "w": 339,
+    "h": 338
+   },
+   "extract": "Freddie Joseph Patek, nicknamed \"the Flea\" or \"the Cricket\", is an American former professional baseball player. He played in Major League Baseball (MLB) as a shortstop from 1968 to 1981, most prominently as a member of the Kansas City Royals, where he was the starting shortstop for eight seasons. A three-time…",
+   "page": "https://en.wikipedia.org/wiki/Freddie_Patek"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1970",
+   "text": "Patek was traded along with Bruce Dal Canton and Jerry May from the Pirates to the Royals for Jackie Hernández, Bob Johnson and Jim Campanis at the Winter Meetings on December 2, 1970.",
+   "links": [
+    "Freddie Patek"
+   ],
+   "about": "Freddie Patek",
+   "score": 25.0,
+   "abouts": [
+    "Freddie Patek"
+   ],
+   "key": "0bf8be4e973a2df3",
+   "headline": "Patek Was Traded Along With Bruce Dal Canton",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fred_Patek_Kansas_City_Royals.jpg",
+    "credit": "Kansas City Royals",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fred_Patek_Kansas_City_Royals.jpg",
+    "alt": "American baseball player (born 1944)",
+    "source": "wikipedia",
+    "of": "Freddie Patek",
+    "w": 339,
+    "h": 338
+   },
+   "extract": "Freddie Joseph Patek, nicknamed \"the Flea\" or \"the Cricket\", is an American former professional baseball player. He played in Major League Baseball (MLB) as a shortstop from 1968 to 1981, most prominently as a member of the Kansas City Royals, where he was the starting shortstop for eight seasons. A three-time…",
+   "page": "https://en.wikipedia.org/wiki/Freddie_Patek"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1967",
+   "text": "At the Winter Meetings in Mexico City on December 2, 1967, Snyder presented a proposal to Major League Baseball owners to establish a franchise in the city.",
+   "links": [
+    "1969 Major League Baseball expansion"
+   ],
+   "about": "1969 Major League Baseball expansion",
+   "score": 52.00958625258787,
+   "abouts": [
+    "1969 Major League Baseball expansion"
+   ],
+   "key": "7b9cf4f893d0e383",
+   "headline": "At the Winter Meetings in Mexico City on December 2, 1967",
+   "image": null,
+   "extract": "The 1969 Major League Baseball expansion resulted in the establishment of expansion franchises in Kansas City and Seattle in the American League and in Montreal and San Diego in the National League of Major League Baseball (MLB). The Kansas City Royals, Montreal Expos, San Diego Padres, and the Seattle Pilots began…",
+   "page": "https://en.wikipedia.org/wiki/1969_Major_League_Baseball_expansion"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1967",
+   "text": "The Pittsburgh Pirates acquire veteran right-hander Ron Kline, 35, from the Minnesota Twins for rookie outfielder Bob Oliver. It's Kline's second stint with the Pirates; he had broken in with a last-place Pittsburgh team in 1952, then led the National League in games lost in both 1956 and 1958. However, Kline will sparkle in 1968 coming out of the Bucs' bullpen (12–5, seven saves, 1.68 ERA).",
+   "links": [
+    "Pittsburgh Pirates",
+    "Ron Kline",
+    "Minnesota Twins"
+   ],
+   "score": 32.0,
+   "abouts": [
+    "Ron Kline",
+    "Pittsburgh Pirates",
+    "Minnesota Twins"
+   ],
+   "about": "Ron Kline",
+   "key": "86332997e95d6e49",
+   "headline": "The Pittsburgh Pirates Acquire Veteran Right-Hander Ron Kline, 35",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ron_Kline_-_Pittsburgh_Pirates_-_1957.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ron_Kline_-_Pittsburgh_Pirates_-_1957.jpg",
+    "alt": "American baseball player (1932–2002)",
+    "source": "wikipedia",
+    "of": "Ron Kline",
+    "w": 219,
+    "h": 375
+   },
+   "extract": "Ronald Lee Kline was an American professional baseball player.",
+   "page": "https://en.wikipedia.org/wiki/Ron_Kline"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1966",
+   "text": "The Minnesota Twins acquire 1964 MLB Cy Young Award-winning right-hander Dean Chance, along with shortstop Jackie Hernández (\"PTBNL\"), from the California Angels for pitcher Pete Cimino, first baseman Don Mincher and centerfielder Jimmie Hall. Chance will win 20 games for the 1967 Twins.",
+   "links": [
+    "Minnesota Twins",
+    "MLB",
+    "Cy Young Award"
+   ],
+   "score": 47.0,
+   "abouts": [
+    "MLB",
+    "Cy Young Award",
+    "Minnesota Twins"
+   ],
+   "about": "MLB",
+   "key": "42ddea929551c736",
+   "headline": "The Minnesota Twins Acquire 1964 MLB Cy Young Award-Winning",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Ferguson_Jenkins%27_Cy_Young_Award%2C_Canadian_Baseball_Hall_of_Fame%2C_St._Marys_Ontario_2944_%284871384701%29.jpg/960px-Ferguson_Jenkins%27_Cy_Young_Award%2C_Canadian_Baseball_Hall_of_Fame%2C_St._Marys_Ontario_2944_%284871384701%29.jpg",
+    "credit": "Robert Taylor from Stirling, ON, Canada",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferguson_Jenkins%27_Cy_Young_Award,_Canadian_Baseball_Hall_of_Fame,_St._Marys_Ontario_2944_(4871384701).jpg",
+    "alt": "Major League Baseball pitching award",
+    "source": "wikipedia",
+    "of": "Cy Young Award",
+    "w": 3456,
+    "h": 2304
+   },
+   "extract": "Major League Baseball (MLB) is a professional baseball league in North America composed of 30 teams, divided equally between the National League (NL) and the American League (AL), with 29 in the United States and 1 in Canada. MLB is the oldest major professional sports league in the United States and Canada and is…",
+   "page": "https://en.wikipedia.org/wiki/Major_League_Baseball"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1961",
+   "text": "MLB clubs vote to curb bonuses. All first-year players not on major-league rosters, except one minor leaguer, can be drafted by any other club for $8,000. Clubs are expected to be unwilling to pay large bonuses for players who will be subject to a draft for just $8,000.",
+   "links": [],
+   "score": 20.0,
+   "abouts": [],
+   "about": null,
+   "key": "c55a5d26e850d7c9",
+   "headline": "MLB Clubs Vote to Curb Bonuses. All First-Year Players Not",
+   "image": null,
+   "extract": "",
+   "page": ""
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1959",
+   "text": "The Baltimore Orioles deal veteran outfielder Bob Nieman to the St. Louis Cardinals for catcher/oufielder Gene Green and minor-league catcher Chuck Staniland.",
+   "links": [
+    "Baltimore Orioles",
+    "Bob Nieman",
+    "St. Louis Cardinals"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Bob Nieman",
+    "Baltimore Orioles",
+    "St. Louis Cardinals"
+   ],
+   "about": "Bob Nieman",
+   "key": "b1a6c3dbfadafbe5",
+   "headline": "The Baltimore Orioles Deal Veteran Outfielder Bob Nieman to the St",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bob_Nieman.jpg",
+    "credit": "Bowman Gum",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bob_Nieman.jpg",
+    "alt": "American baseball player and scout (1927–1985)",
+    "source": "wikipedia",
+    "of": "Bob Nieman",
+    "w": 438,
+    "h": 296
+   },
+   "extract": "Robert Charles Nieman was an American professional baseball player and scout. An outfielder, he spent all or parts of a dozen Major League Baseball seasons with the St. Louis Browns (1951–52), Detroit Tigers (1953–54), Chicago White Sox (1955–56), Baltimore Orioles (1956–59), St. Louis Cardinals (1960–61), Cleveland…",
+   "page": "https://en.wikipedia.org/wiki/Bob_Nieman"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1957",
+   "text": "Three Pacific Coast League franchises are forced to relocate when the Brooklyn Dodgers confirm their long-rumored move to Los Angeles for the 1958 season and the New York Giants announce their move to San Francisco. The Hollywood Stars move from Los Angeles to Salt Lake City, the Los Angeles Angels transfer to Spokane, Washington, and the San Francisco Seals move to Phoenix, Arizona.",
+   "links": [
+    "Pacific Coast League",
+    "Brooklyn Dodgers",
+    "New York Giants (baseball)"
+   ],
+   "score": 35.0,
+   "abouts": [
+    "Pacific Coast League",
+    "Brooklyn Dodgers",
+    "New York Giants (baseball)"
+   ],
+   "about": "Pacific Coast League",
+   "key": "29086057ac102431",
+   "headline": "Three Pacific Coast League Franchises Are Forced to Relocate When",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Brooklyn_Dodgers_Primary_Logo_%281945_to_1957%29.png",
+    "credit": "Brooklyn Dodgers",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Dodgers_Primary_Logo_(1945_to_1957).png",
+    "alt": "Baseball team in New York (1883–1957)",
+    "source": "wikipedia",
+    "of": "Brooklyn Dodgers",
+    "w": 392,
+    "h": 255
+   },
+   "extract": "The Pacific Coast League (PCL) is a Minor League Baseball league that operates in the Western United States. Along with the International League, it is one of two leagues playing at the Triple-A level, which is one grade below Major League Baseball (MLB).",
+   "page": "https://en.wikipedia.org/wiki/Pacific_Coast_League"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1953",
+   "text": "The St. Louis Cardinals obtain rookie shortstop Alex Grammas from the Cincinnati Redlegs for pitcher Jack Crimian and $100,000.",
+   "links": [
+    "St. Louis Cardinals",
+    "Alex Grammas",
+    "Cincinnati Redlegs"
+   ],
+   "score": 23.85426005821072,
+   "abouts": [
+    "Alex Grammas",
+    "St. Louis Cardinals",
+    "Cincinnati Redlegs"
+   ],
+   "about": "Alex Grammas",
+   "key": "75212263bdd6639a",
+   "headline": "The St. Louis Cardinals Obtain Rookie Shortstop Alex Grammas",
+   "image": null,
+   "extract": "Alexander Peter Grammas was an Greek-American professional baseball infielder, manager and coach. A native of Birmingham, Alabama, Grammas played in Major League Baseball (MLB) for the St. Louis Cardinals, Cincinnati Redlegs and Chicago Cubs. He threw and batted right-handed, and was listed as 6 feet (1.83 m) tall and…",
+   "page": "https://en.wikipedia.org/wiki/Alex_Grammas"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1952",
+   "text": "The Pittsburgh Pirates draft relief pitcher Elroy Face from the Montreal Royals, the top minor league affiliate of the Brooklyn Dodgers. During a 15-year career with the Pirates, Face will lead the National League in saves three times and will be a three-time All-Star, as well as his amazing 18 relief wins in 1959 remains a major league record.",
+   "links": [
+    "Pittsburgh Pirates",
+    "Elroy Face",
+    "Montreal Royals"
+   ],
+   "score": 45.0,
+   "abouts": [
+    "Elroy Face",
+    "Pittsburgh Pirates",
+    "Montreal Royals"
+   ],
+   "about": "Elroy Face",
+   "key": "060dc3cd9a294f80",
+   "headline": "The Pittsburgh Pirates Draft Relief Pitcher Elroy Face",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Roy_Face_-_Pittsburgh_Pirates_-_1966.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Roy_Face_-_Pittsburgh_Pirates_-_1966.jpg",
+    "alt": "American baseball player (1928–2026)",
+    "source": "wikipedia",
+    "of": "Elroy Face",
+    "w": 237,
+    "h": 301
+   },
+   "extract": "ElRoy Leon Face, nicknamed \"The Baron of the Bullpen\", was an American right-handed relief pitcher in Major League Baseball from 1953 to 1969, almost entirely for the Pittsburgh Pirates, with whom he made the forkball pitch famous. A pioneer of modern relief pitching in the archetype of what came to be known as the…",
+   "page": "https://en.wikipedia.org/wiki/Roy_Face"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1948",
+   "text": "Stan Musial of the St. Louis Cardinals is selected 1948's National League Most Valuable Player. Setting personal bests in almost every category, Musial led the NL in batting average (.376), runs (135), hits (230), doubles (46), triples (18), RBI (131), on-base percentage (.450), slugging percentage (.702), OPS (1.152), total bases (.429), and WAR (11.3). Musial, 28, wins his third MVP trophy since 1943.",
+   "links": [
+    "Stan Musial",
+    "St. Louis Cardinals",
+    "National League Most Valuable Player Award"
+   ],
+   "score": 45.0,
+   "abouts": [
+    "Stan Musial",
+    "National League Most Valuable Player Award",
+    "St. Louis Cardinals"
+   ],
+   "about": "Stan Musial",
+   "key": "667f2ef70425c982",
+   "headline": "Stan Musial of the St. Louis Cardinals Is Selected 1948's National",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Stan_Musial_1953.jpg/960px-Stan_Musial_1953.jpg",
+    "credit": "Bowman Gum",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Stan_Musial_1953.jpg",
+    "alt": "American baseball player (1920–2013)",
+    "source": "wikipedia",
+    "of": "Stan Musial",
+    "w": 1231,
+    "h": 1707
+   },
+   "extract": "Stanley Frank Musial, nicknamed \"Stan the Man\", was an American professional baseball player. Widely considered to be one of the greatest and most consistent hitters in baseball history, Musial spent 22 seasons as an outfielder and first baseman in Major League Baseball (MLB), playing for the St. Louis Cardinals from…",
+   "page": "https://en.wikipedia.org/wiki/Stan_Musial"
+  },
+  {
+   "src": "yearpage",
+   "kind": "death",
+   "year": "1944",
+   "text": "Eiji Sawamura, 27, Hall of Fame Japanese pitcher who played for the Tokyo Kyojin.",
+   "links": [
+    "Eiji Sawamura"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Eiji Sawamura"
+   ],
+   "about": "Eiji Sawamura",
+   "key": "b81887cd64fcb827",
+   "headline": "Eiji Sawamura, 27, Hall of Fame Japanese Pitcher Who Played",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Eiji_Sawamura.jpg",
+    "credit": "Published by 日本スポーツ出版社",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Eiji_Sawamura.jpg",
+    "alt": "Japanese baseball player",
+    "source": "wikipedia",
+    "of": "Eiji Sawamura",
+    "w": 619,
+    "h": 1353
+   },
+   "extract": "Eiji Sawamura was a Japanese professional baseball player. A right-handed pitcher, he played in Japan for the Yomiuri Giants. He is one of just two pitchers in Japanese baseball history to throw three no-hitters and the only one to do so for thirty years. He is one of just six numbers to be retired by the Giants in…",
+   "page": "https://en.wikipedia.org/wiki/Eiji_Sawamura"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1928",
+   "text": "St. Louis Cardinals first baseman Jim Bottomley, who hit 325 with 31 home runs and 126 RBI, is elected National League Most Valuable Player with 76 points for 70 of Freddie Lindstrom, whose .358 batting average was third behind Rogers Hornsby (.387) and Paul Waner (.370).",
+   "links": [
+    "first baseman",
+    "Jim Bottomley",
+    "Freddie Lindstrom"
+   ],
+   "score": 40.0,
+   "abouts": [
+    "first baseman",
+    "Jim Bottomley",
+    "Freddie Lindstrom"
+   ],
+   "about": "first baseman",
+   "key": "503b78367ae3b3a2",
+   "headline": "St. Louis Cardinals First Baseman Jim Bottomley, Who Hit 325",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Jim_Bottomley_-_Cardinals.jpg",
+    "credit": "Kashin Publications",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Jim_Bottomley_-_Cardinals.jpg",
+    "alt": "American baseball player and manager (1900–1959)",
+    "source": "wikipedia",
+    "of": "Jim Bottomley",
+    "w": 339,
+    "h": 450
+   },
+   "extract": "A first baseman, abbreviated 1B, is the player on a baseball or softball team who plays near first base, the first of four bases a baserunner must touch in succession to score a run. The first baseman is responsible for fielding ground ball hits in their area and receiving throws from other fielders to record outs at…",
+   "page": "https://en.wikipedia.org/wiki/First_baseman"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1927",
+   "text": "The Detroit Tigers send outfielder Heinie Manush along with first baseman Lu Blue to the St. Louis Browns in exchange for shortstop Chick Galloway, outfielder Harry Rice and pitcher Elam Vangilder. Manush, who batted .298 for Detroit in the regular season, will explode in 1928 with the Browns, batting .378 with 104 runs, 90 extra bases, 108 RBI, and a league-leading 241 hits.",
+   "links": [
+    "Detroit Tigers",
+    "Heinie Manush",
+    "Lu Blue"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Heinie Manush",
+    "Lu Blue",
+    "Detroit Tigers"
+   ],
+   "about": "Heinie Manush",
+   "key": "f6627cbcd545b4f6",
+   "headline": "The Detroit Tigers Send Outfielder Heinie Manush Along",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/HeinieManushGoudeycard.jpg",
+    "credit": "Goudey",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:HeinieManushGoudeycard.jpg",
+    "alt": "American baseball player (1901–1971)",
+    "source": "wikipedia",
+    "of": "Heinie Manush",
+    "w": 320,
+    "h": 386
+   },
+   "extract": "Henry Emmett Manush, nicknamed \"Heinie\", was an American baseball outfielder. He played professional baseball for 20 years from 1920 to 1939, including 17 years in Major League Baseball for the Detroit Tigers (1923–1927), St. Louis Browns (1928–1930), Washington Senators (1930–1935), Boston Red Sox (1936), Brooklyn…",
+   "page": "https://en.wikipedia.org/wiki/Heinie_Manush"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1916",
+   "text": "1916 – Under pressure from the Players' League, the National Commission orders that injured players shall get full pay for the duration of their contracts. The injury clause previously let clubs suspend players after 15 days pay.",
+   "links": [
+    "Players' League",
+    "National Baseball Commission"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Players' League",
+    "National Baseball Commission"
+   ],
+   "about": "Players' League",
+   "key": "c9148169a898551e",
+   "headline": "1916 – Under Pressure From the Players' League",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/National_Baseball_Commission%2C_Jan._1909-Left_to_right-_Harry_Pulliam%2C_Aug._Herrmann%2C_Ban_Johnson%2C_J.E._Bruce%2C_Secy._LCCN96510166.jpg/960px-National_Baseball_Commission%2C_Jan._1909-Left_to_right-_Harry_Pulliam%2C_Aug._Herrmann%2C_Ban_Johnson%2C_J.E._Bruce%2C_Secy._LCCN96510166.jpg",
+    "credit": "George Grantham Bain Collection",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Baseball_Commission,_Jan._1909-Left_to_right-_Harry_Pulliam,_Aug._Herrmann,_Ban_Johnson,_J.E._Bruce,_Secy._LCCN96510166.jpg",
+    "alt": "Governing body of baseball (1903–1920)",
+    "source": "wikipedia",
+    "of": "National Baseball Commission",
+    "w": 1536,
+    "h": 1051
+   },
+   "extract": "The Players' National League of Professional Base Ball Clubs, popularly known as the Players' League (PL), was a short-lived but star-studded American professional baseball league of the 19th century. The PL was formed by the Brotherhood of Professional Base Ball Players in November 1889, after a dispute over pay with…",
+   "page": "https://en.wikipedia.org/wiki/Players'_League"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1914",
+   "text": "Pitcher Eddie Plank officially jumps to the Federal League, signing a contract with the St. Louis Terriers.",
+   "links": [
+    "Eddie Plank",
+    "St. Louis Terriers",
+    "New York Times"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Eddie Plank",
+    "New York Times",
+    "St. Louis Terriers"
+   ],
+   "about": "Eddie Plank",
+   "key": "be44ab0c09fa3756",
+   "headline": "Pitcher Eddie Plank Officially Jumps to the Federal League",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Eddie_Plank_Baseball.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Eddie_Plank_Baseball.jpg",
+    "alt": "American baseball player (1875-1926)",
+    "source": "wikipedia",
+    "of": "Eddie Plank",
+    "w": 330,
+    "h": 395
+   },
+   "extract": "Edward Stewart Plank, nicknamed \"Gettysburg Eddie\", was an American professional baseball player. A pitcher, Plank played in the major leagues for the Philadelphia Athletics from 1901 through 1914, the St. Louis Terriers in 1915, and the St. Louis Browns in 1916 and 1917.",
+   "page": "https://en.wikipedia.org/wiki/Eddie_Plank"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1887",
+   "text": "The International League disbands, as the Syracuse, Toronto, Hamilton, and Buffalo teams split off to form the International Association, while Newark, Jersey City, Wilkes-Barre, and Scranton, become the nucleus of the Central League.",
+   "links": [
+    "International League"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "International League"
+   ],
+   "about": "International League",
+   "key": "7ee59e794c96f7db",
+   "headline": "The International League Disbands, as the Syracuse, Toronto",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/International_League_executives_%28baseball%29_LCCN2014700550.jpg/960px-International_League_executives_%28baseball%29_LCCN2014700550.jpg",
+    "credit": "Bain News Service, publisher",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:International_League_executives_(baseball)_LCCN2014700550.jpg",
+    "alt": "International League",
+    "source": "commons",
+    "of": "International League",
+    "w": 4815,
+    "h": 3296
+   },
+   "extract": "The International League (IL) is a Minor League Baseball league that operates in the United States. Along with the Pacific Coast League, it is one of two leagues playing at the Triple-A level, which is one grade below Major League Baseball (MLB).",
+   "page": "https://en.wikipedia.org/wiki/International_League"
+  }
+ ],
+ "wire": {
+  "count": 777,
+  "items": [
+   {
+    "year": 2009,
+    "text": "Billy Wagner signs with the Braves",
+    "star": true
+   },
+   {
+    "year": 2002,
+    "text": "Jim Thome signs with the Phillies",
+    "star": true
+   },
+   {
+    "year": 1995,
+    "text": "Fred McGriff signs with the Braves",
+    "star": true
+   },
+   {
+    "year": 1993,
+    "text": "Harold Baines signs with the Orioles",
+    "star": true
+   },
+   {
+    "year": 1993,
+    "text": "Eddie Murray signs with the Indians",
+    "star": true
+   },
+   {
+    "year": 1992,
+    "text": "Alan Trammell signs with the Tigers",
+    "star": true
+   },
+   {
+    "year": 1971,
+    "text": "Dodgers trade Doyle Alexander, Bob O'Brien, Sergio Robles and Royle Stillman to the Orioles for Frank Robinson and Pete Richert",
+    "star": true
+   },
+   {
+    "year": 1971,
+    "text": "Dodgers trade Dick Allen to the White Sox for Tommy John and Steve Huntz",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "316",
+    "note": "most in 2020 (56)"
+   },
+   {
+    "label": "Trades made",
+    "value": "160",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "145",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2019",
+    "note": "68 transactions"
+   }
+  ],
+  "years": [
+   1898,
+   2020
+  ]
+ },
+ "papers": [
+  {
+   "year": 1941,
+   "paper": "Le messager (Lewiston, Me.)",
+   "page": 4,
+   "url": "https://www.loc.gov/resource/sn83045313/1941-12-02/ed-1/?sp=4&q=baseball"
+  },
+  {
+   "year": 1961,
+   "paper": "Evening star (Washington, D.C.)",
+   "page": 12,
+   "url": "https://www.loc.gov/resource/sn83045462/1961-12-02/ed-1/?sp=12&q=baseball"
+  }
+ ]
+}
