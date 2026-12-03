@@ -1,0 +1,97 @@
+{
+ "month": 12,
+ "day": 3,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 495,
+  "items": [
+   {
+    "year": 2018,
+    "text": "Mariners trade Robinson Cano, Edwin Diaz and cash to the Mets for Jay Bruce, Anthony Swarzak, Gerson Bautista, Jarred Kelenic and Justin Dunn",
+    "star": false
+   },
+   {
+    "year": 2018,
+    "text": "Mariners trade Jean Segura, Juan Nicasio and James Pazos to the Phillies for Carlos Santana and J.P. Crawford",
+    "star": false
+   },
+   {
+    "year": 2013,
+    "text": "Rangers trade Craig Gentry and Josh Lindblom to the Athletics for Michael Choice and Chris Bostick",
+    "star": false
+   },
+   {
+    "year": 2013,
+    "text": "Rockies trade Dexter Fowler and cash to the Astros for Jordan Lyles and Brandon Barnes",
+    "star": false
+   },
+   {
+    "year": 2009,
+    "text": "Cubs trade Jake Fox and Aaron Miles to the Athletics for Jeff Gray, Ronny Morla and Matthew Spencer",
+    "star": false
+   },
+   {
+    "year": 1989,
+    "text": "Dave Parker signs with the Brewers",
+    "star": true
+   },
+   {
+    "year": 1974,
+    "text": "Braves trade cash to the White Sox for Dick Allen",
+    "star": true
+   },
+   {
+    "year": 1957,
+    "text": "Orioles trade Tito Francona, Ray Moore and Billy Goodman to the White Sox for Larry Doby, Jim Marshall, Russ Heman and Jack Harshman",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "5",
+    "note": "most in 2015 (3)"
+   },
+   {
+    "label": "Trades made",
+    "value": "198",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "174",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1973",
+    "note": "26 transactions"
+   }
+  ],
+  "years": [
+   1891,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
