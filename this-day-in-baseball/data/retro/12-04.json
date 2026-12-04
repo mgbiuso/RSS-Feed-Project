@@ -1,0 +1,97 @@
+{
+ "month": 12,
+ "day": 4,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 445,
+  "items": [
+   {
+    "year": 2019,
+    "text": "Orioles trade Dylan Bundy to the Angels for Zach Peek, Kyle Brnovich, Kyle Bradish and Isaac Mattson",
+    "star": false
+   },
+   {
+    "year": 2008,
+    "text": "Braves trade Brent Lillibridge, Tyler Flowers, Jon Gilmore and Santos Rodriguez to the White Sox for Javier Vazquez and Boone Logan",
+    "star": false
+   },
+   {
+    "year": 2001,
+    "text": "John Smoltz signs with the Braves",
+    "star": true
+   },
+   {
+    "year": 1992,
+    "text": "Kirby Puckett signs with the Twins",
+    "star": true
+   },
+   {
+    "year": 1988,
+    "text": "Dodgers trade Juan Bell, Brian Holton and Ken Howell to the Orioles for Eddie Murray",
+    "star": true
+   },
+   {
+    "year": 1980,
+    "text": "Don Sutton signs with the Astros",
+    "star": true
+   },
+   {
+    "year": 1957,
+    "text": "Indians trade Early Wynn and Al Smith to the White Sox for Minnie Minoso and Fred Hatfield",
+    "star": true
+   },
+   {
+    "year": 1941,
+    "text": "Lloyd Waner signs with the Phillies",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 1956 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "201",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "150",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1989",
+    "note": "24 transactions"
+   }
+  ],
+  "years": [
+   1901,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
