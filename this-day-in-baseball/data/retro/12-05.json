@@ -1,0 +1,92 @@
+{
+ "month": 12,
+ "day": 5,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 477,
+  "items": [
+   {
+    "year": 2002,
+    "text": "Tom Glavine signs with the Mets",
+    "star": true
+   },
+   {
+    "year": 1995,
+    "text": "Wade Boggs signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 1995,
+    "text": "Paul Molitor signs with the Twins",
+    "star": true
+   },
+   {
+    "year": 1990,
+    "text": "Padres trade Joe Carter and Roberto Alomar to the Blue Jays for Fred McGriff and Tony Fernandez",
+    "star": true
+   },
+   {
+    "year": 1985,
+    "text": "Don Sutton signs with the Angels",
+    "star": true
+   },
+   {
+    "year": 1984,
+    "text": "Athletics trade cash, Rickey Henderson and Bert Bradley to the Yankees for Stan Javier, Jay Howell, Jose Rijo, Eric Plunk and Tim Birtsas",
+    "star": true
+   },
+   {
+    "year": 1963,
+    "text": "Phillies trade Don Demeter and Jack Hamilton to the Tigers for Jim Bunning and Gus Triandos",
+    "star": true
+   },
+   {
+    "year": 1946,
+    "text": "Red Ruffing signs with the White Sox",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Trades made",
+    "value": "185",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "156",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1994",
+    "note": "30 transactions"
+   }
+  ],
+  "years": [
+   1905,
+   2019
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
