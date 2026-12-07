@@ -1,0 +1,159 @@
+{
+ "month": 12,
+ "day": 7,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 627,
+  "items": [
+   {
+    "year": 2011,
+    "text": "David Ortiz signs with the Red Sox",
+    "star": true
+   },
+   {
+    "year": 2010,
+    "text": "Derek Jeter signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 2010,
+    "text": "Mariano Rivera signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 2009,
+    "text": "Ivan Rodriguez signs with the Nationals",
+    "star": true
+   },
+   {
+    "year": 2005,
+    "text": "Trevor Hoffman signs with the Padres",
+    "star": true
+   },
+   {
+    "year": 1984,
+    "text": "Athletics trade Ray Burris and Eric Barry to the Brewers for Don Sutton",
+    "star": true
+   },
+   {
+    "year": 1967,
+    "text": "Braves trade Bobby Cox to the Yankees for Bob Tillman and Dale Roberts",
+    "star": true
+   },
+   {
+    "year": 1946,
+    "text": "Indians trade Gene Woodling to the Pirates for Al Lopez",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "26",
+    "note": "most in 1996 (12)"
+   },
+   {
+    "label": "Trades made",
+    "value": "204",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "294",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2005",
+    "note": "40 transactions"
+   }
+  ],
+  "years": [
+   1897,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [
+   {
+    "year": 1930,
+    "name": "Fred Millican",
+    "star": false,
+    "seasons": 16
+   },
+   {
+    "year": 1930,
+    "name": "Richard Cannon",
+    "star": false,
+    "seasons": 1
+   },
+   {
+    "year": 1930,
+    "name": "Fahey",
+    "star": false,
+    "seasons": 1
+   },
+   {
+    "year": 1930,
+    "name": "Tony Galindo",
+    "star": false,
+    "seasons": 1
+   }
+  ],
+  "farewells": [
+   {
+    "year": 1930,
+    "name": "Willie Bobo",
+    "star": false,
+    "seasons": 7
+   },
+   {
+    "year": 1930,
+    "name": "Joe Pirrone",
+    "star": false,
+    "seasons": 6
+   },
+   {
+    "year": 1930,
+    "name": "Joe Eddleman",
+    "star": false,
+    "seasons": 2
+   },
+   {
+    "year": 1930,
+    "name": "Richard Cannon",
+    "star": false,
+    "seasons": 1
+   },
+   {
+    "year": 1930,
+    "name": "Fahey",
+    "star": false,
+    "seasons": 1
+   },
+   {
+    "year": 1930,
+    "name": "Tony Galindo",
+    "star": false,
+    "seasons": 1
+   }
+  ],
+  "debutCount": 4,
+  "farewellCount": 6,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
