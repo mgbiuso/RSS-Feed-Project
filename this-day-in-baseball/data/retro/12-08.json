@@ -1,0 +1,97 @@
+{
+ "month": 12,
+ "day": 8,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 570,
+  "items": [
+   {
+    "year": 2006,
+    "text": "Mike Piazza signs with the Athletics",
+    "star": true
+   },
+   {
+    "year": 1987,
+    "text": "Cubs trade Lee Smith to the Red Sox for Al Nipper and Calvin Schiraldi",
+    "star": true
+   },
+   {
+    "year": 1987,
+    "text": "Reds trade Dave Parker to the Athletics for Jose Rijo and Tim Birtsas",
+    "star": true
+   },
+   {
+    "year": 1981,
+    "text": "Fergie Jenkins signs with the Cubs",
+    "star": true
+   },
+   {
+    "year": 1980,
+    "text": "Padres trade Rollie Fingers, Bob Shirley and Gene Tenace to the Cardinals for Terry Kennedy, Steve Swisher, Mike Phillips, John Littlefield, John Urrea, Kim Seaman and Al Olmsted",
+    "star": true
+   },
+   {
+    "year": 1977,
+    "text": "Rangers trade Adrian Devine, Tommy Boggs and Eddie Miller to the Braves",
+    "star": true
+   },
+   {
+    "year": 1961,
+    "text": "Mets buy Richie Ashburn from the Cubs",
+    "star": true
+   },
+   {
+    "year": 1899,
+    "text": "Pirates trade cash, Jack Chesbro, George Fox, John O'Brien and Art Madison to the Colonels for Rube Waddell, Bert Cunningham, Deacon Phillippe, Jack Wadsworth, Chief Zimmer, Tacks Latimer, Tom Messitt, Mike Kelley, Claude Ritchey, Tommy Leach, Fred Clarke and Honus Wagner",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 2009 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "251",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "176",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2005",
+    "note": "40 transactions"
+   }
+  ],
+  "years": [
+   1899,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}

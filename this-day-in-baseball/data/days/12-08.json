@@ -1,0 +1,799 @@
+{
+ "month": 12,
+ "day": 8,
+ "stories": [
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1966",
+   "text": "The St. Louis Cardinals acquire right fielder Roger Maris, holder of MLB's single-season home run record, from the New York Yankees for third baseman Charley Smith. Maris, 32, a seven-time All-Star, two-time American League Most Valuable Player, five-time AL champion, and two-time World Series champion, will play two seasons for the Redbirds, winning a 1967 World Series ring and two National League titles.",
+   "links": [
+    "St. Louis Cardinals",
+    "Roger Maris",
+    "New York Yankees"
+   ],
+   "score": 142.0,
+   "abouts": [
+    "Roger Maris",
+    "St. Louis Cardinals",
+    "New York Yankees"
+   ],
+   "about": "Roger Maris",
+   "key": "a75cce7f0ea809e0",
+   "headline": "The St. Louis Cardinals Acquire Right Fielder Roger Maris",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Roger_Maris_1960.png",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Roger_Maris_1960.png",
+    "alt": "American baseball player (1934–1985)",
+    "source": "wikipedia",
+    "of": "Roger Maris",
+    "w": 296,
+    "h": 405
+   },
+   "extract": "Roger Eugene Maris was an American professional baseball right fielder who played 12 seasons in Major League Baseball (MLB). He is best known for setting a new MLB single-season home run record with 61 home runs in 1961.",
+   "page": "https://en.wikipedia.org/wiki/Roger_Maris",
+   "lead": true
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2017",
+   "text": "Japanese star Shohei Ohtani agreed to sign with the Los Angeles Angels, according to his agent Nez Balelo. Ohtani, a pitcher with a triple-digit fastball as well as a slugging outfielder, had met previously with the Chicago Cubs, Los Angeles Dodgers, San Diego Padres, San Francisco Giants, Seattle Mariners and Texas Rangers.",
+   "links": [
+    "Shohei Ohtani",
+    "earned run average",
+    "Walks plus hits per inning pitched"
+   ],
+   "score": 35,
+   "abouts": [
+    "Shohei Ohtani",
+    "earned run average",
+    "Walks plus hits per inning pitched"
+   ],
+   "about": "Shohei Ohtani",
+   "key": "5ef4958117cd93e2",
+   "headline": "Japanese Star Shohei Ohtani Agreed to Sign",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg/960px-Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg",
+    "credit": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg",
+    "alt": "Japanese baseball player (born 1994)",
+    "source": "wikipedia",
+    "of": "Shohei Ohtani",
+    "w": 1667,
+    "h": 2145
+   },
+   "extract": "Shohei Ohtani is a Japanese professional baseball designated hitter and pitcher for the Los Angeles Dodgers of Major League Baseball (MLB). Nicknamed \"Shotime\", he has previously played in MLB for the Los Angeles Angels and in Nippon Professional Baseball (NPB) for the Hokkaido Nippon-Ham Fighters. Because of his…",
+   "page": "https://en.wikipedia.org/wiki/Shohei_Ohtani"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2015",
+   "text": "On December 8, 2015, The Bees announced Patrick Day as the first general manager in franchise history.",
+   "links": [
+    "New Britain Bees"
+   ],
+   "about": "New Britain Bees",
+   "score": 37.0,
+   "abouts": [
+    "New Britain Bees"
+   ],
+   "key": "d813eb5f3e5e780f",
+   "headline": "The Bees Announced Patrick Day",
+   "image": null,
+   "extract": "The New Britain Bees are an American collegiate summer baseball team based in New Britain, Connecticut. They are a member of the Futures Collegiate Baseball League (FCBL), a wood-bat league with teams in New Hampshire, Massachusetts, Connecticut, and Vermont. Founded in October 2015, the Bees played the 2016 to 2019…",
+   "page": "https://en.wikipedia.org/wiki/New_Britain_Bees"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2014",
+   "text": "The Baseball Hall of Fame and Museum's Golden Era Committee fails to elect any of the 10 candidates from a group whose primary contributions were from 1947 through 1972. Tony Oliva and Dick Allen come the closest, each receiving 11 of 16 votes, one shy of the 75 percent needed for election. Jim Kaat garners 10 votes, followed by Maury Wills with nine and Minnie Miñoso with eight.",
+   "links": [
+    "Tony Oliva",
+    "Dick Allen",
+    "Jim Kaat"
+   ],
+   "score": 59.793297135264666,
+   "abouts": [
+    "Dick Allen",
+    "Jim Kaat",
+    "Tony Oliva"
+   ],
+   "about": "Dick Allen",
+   "key": "c5f411d40d54117c",
+   "headline": "The Baseball Hall of Fame and Museum's Golden Era Committee Fails",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Dick_Allen.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dick_Allen.jpg",
+    "alt": "American baseball player (1942–2020)",
+    "source": "wikipedia",
+    "of": "Dick Allen",
+    "w": 290,
+    "h": 398
+   },
+   "extract": "Richard Anthony Allen, nicknamed \"Crash\" and \"the Wampum Walloper\", was an American professional baseball player. During his 15-year Major League Baseball (MLB) career, he played as a first baseman and third baseman, most notably for the Philadelphia Phillies and Chicago White Sox, and was one of baseball's top…",
+   "page": "https://en.wikipedia.org/wiki/Dick_Allen"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2011",
+   "text": "The Los Angeles Angels of Anaheim win the Albert Pujols sweepstakes, signing the free agent to the second-highest contract amount in baseball history: $254 million over 10 years.",
+   "links": [
+    "Los Angeles Angels of Anaheim",
+    "Albert Pujols",
+    "free agent"
+   ],
+   "score": 33.361644021112085,
+   "abouts": [
+    "Albert Pujols",
+    "free agent",
+    "Los Angeles Angels of Anaheim"
+   ],
+   "about": "Albert Pujols",
+   "key": "336a169ce30619b9",
+   "headline": "The Los Angeles Angels of Anaheim Win the Albert Pujols Sweepstakes",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Albert_Pujols_%28MLB_All-Star_Game_July_11%2C_2006%29.jpg",
+    "credit": "Rafael Amado Deras",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Albert_Pujols_(MLB_All-Star_Game_July_11,_2006).jpg",
+    "alt": "Dominican-American baseball player (born 1980)",
+    "source": "wikipedia",
+    "of": "Albert Pujols",
+    "w": 380,
+    "h": 432
+   },
+   "extract": "José Alberto Pujols Alcántara is a Dominican-American professional baseball manager and former first baseman and designated hitter who is the President of Baseball Operations of the Estrellas Orientales of the Dominican Professional Baseball League. He played 22 seasons in Major League Baseball (MLB) for the St. Louis…",
+   "page": "https://en.wikipedia.org/wiki/Albert_Pujols"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2011",
+   "text": "On December 8, 2011, the Angels shocked the baseball world by signing former St.",
+   "links": [
+    "2012 Los Angeles Angels season"
+   ],
+   "about": "2012 Los Angeles Angels season",
+   "score": 22.44275358250222,
+   "abouts": [
+    "2012 Los Angeles Angels season"
+   ],
+   "key": "4cc5d2d3488ebfe9",
+   "headline": "The Angels Shocked the Baseball World by Signing Former St",
+   "image": null,
+   "extract": "The 2012 Los Angeles Angels of Anaheim season was the franchise's 52nd season and 47th in Anaheim. The Angels would miss the playoffs for the third straight season, finishing third in the American League West at 89–73.",
+   "page": "https://en.wikipedia.org/wiki/2012_Los_Angeles_Angels_season"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2010",
+   "text": "The National Baseball Hall of Fame announces Dave Van Horne as the 2011 recipient of the Ford C. Frick Award for excellence in baseball broadcasting. He will receive the award alongside Conlin on July 23, 2011.",
+   "links": [
+    "Dave Van Horne",
+    "Ford C. Frick Award"
+   ],
+   "score": 58.379807748210844,
+   "abouts": [
+    "Ford C. Frick Award",
+    "Dave Van Horne"
+   ],
+   "about": "Ford C. Frick Award",
+   "key": "9eea862580be3c04",
+   "headline": "The National Baseball Hall of Fame Announces Dave Van Horne",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/1962_Baseball_Guide_p2.jpg/960px-1962_Baseball_Guide_p2.jpg",
+    "credit": "J. G. Taylor Spink",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1962_Baseball_Guide_p2.jpg",
+    "alt": "Annual award for baseball broadcasters",
+    "source": "wikipedia",
+    "of": "Ford C. Frick Award",
+    "w": 1894,
+    "h": 2635
+   },
+   "extract": "The Ford C. Frick Award is presented annually by the Baseball Hall of Fame in the United States to a broadcaster for \"major contributions to baseball\". It is named for Ford C. Frick, former commissioner of baseball. Before his career as an executive, Frick was a baseball writer and occasional broadcaster; he gained…",
+   "page": "https://en.wikipedia.org/wiki/Ford_C._Frick_Award"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2006",
+   "text": "On December 8, 2006, Cortés signed with the San Francisco Giants, but before pitching for the Giants, he was loaned to the Triple-A Mexican League where in 2008 he made the midseason All-Star team.",
+   "links": [
+    "David Cortés (baseball)"
+   ],
+   "about": "David Cortés (baseball)",
+   "score": 29.62139643030941,
+   "abouts": [
+    "David Cortés (baseball)"
+   ],
+   "key": "b5f34046906d892d",
+   "headline": "Cortés Signed With the San Francisco Giants",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/%C3%81ngel_David_Cort%C3%A9s_Villegas_%28Official_Photo%2C_2014%29_Chamber_of_Deputies_of_Bolivia.png",
+    "credit": "Chamber of Deputies",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_David_Cort%C3%A9s_Villegas_(Official_Photo,_2014)_Chamber_of_Deputies_of_Bolivia.png",
+    "alt": "David Cortés (baseball)",
+    "source": "commons",
+    "of": "David Cortés (baseball)",
+    "w": 251,
+    "h": 321
+   },
+   "extract": "David Cárdenas Cortés is a Mexican former professional baseball pitcher. He has played in Major League Baseball for the Atlanta Braves (1999), Cleveland Indians (2003), and Colorado Rockies (2005–2006).",
+   "page": "https://en.wikipedia.org/wiki/David_Cort%C3%A9s_(baseball)"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2004",
+   "text": "Finally, Major League Baseball Players Association officials report that they are closer to an agreement on a drug-testing program that will incorporate more tests‚ and stiffer penalties. MLBPA executive director Donald Fehr says he expects the plan to be in place by spring training.",
+   "links": [
+    "Major League Baseball Players Association",
+    "Donald Fehr",
+    "spring training"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Major League Baseball Players Association",
+    "Donald Fehr",
+    "spring training"
+   ],
+   "about": "Major League Baseball Players Association",
+   "key": "924dfabea8fa71fc",
+   "headline": "Finally, Major League Baseball Players Association Officials Report",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Donald_Fehr_%282011%29.jpg/960px-Donald_Fehr_%282011%29.jpg",
+    "credit": "Bruce C. Cooper (uploader)",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Donald_Fehr_(2011).jpg",
+    "alt": "American sports labor leader",
+    "source": "wikipedia",
+    "of": "Donald Fehr",
+    "w": 983,
+    "h": 1017
+   },
+   "extract": "The Major League Baseball Players Association (MLBPA) is the labor union representing all current Major League Baseball (MLB) and Minor League Baseball (MiLB) players. All players, managers, coaches, and athletic trainers who hold or have held a signed contract with a Major League club are eligible for membership in…",
+   "page": "https://en.wikipedia.org/wiki/Major_League_Baseball_Players_Association"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1985",
+   "text": "The world-champion Kansas City Royals retain designated hitter Hal McRae, granted free agency November 12. McRae, 40, will return to the Royals for his 14th season.",
+   "links": [
+    "1985 World Series",
+    "Kansas City Royals",
+    "Hal McRae"
+   ],
+   "score": 55.15785016070551,
+   "abouts": [
+    "1985 World Series",
+    "Hal McRae",
+    "Kansas City Royals"
+   ],
+   "about": "1985 World Series",
+   "key": "ace21135dfdfa516",
+   "headline": "The World-Champion Kansas City Royals Retain Designated Hitter Hal",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Hal_McRae_-_Kansas_City_Royals_-_1980.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hal_McRae_-_Kansas_City_Royals_-_1980.jpg",
+    "alt": "American baseball player and manager (born 1945)",
+    "source": "wikipedia",
+    "of": "Hal McRae",
+    "w": 272,
+    "h": 275
+   },
+   "extract": "The 1985 World Series was the championship series of Major League Baseball's (MLB) 1985 season. The 82nd edition of the World Series, it was a best-of-seven playoff played between the American League (AL) champion Kansas City Royals and the National League (NL) champion St. Louis Cardinals. The Royals upset the…",
+   "page": "https://en.wikipedia.org/wiki/1985_World_Series"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1984",
+   "text": "The Oakland Athletics send closer Bill Caudill to the Toronto Blue Jays for shortstop Alfredo Griffin, outfielder Dave Collins and cash. Caudill was an AL All-Star in 1984 and fanned the side in his one-inning appearance.",
+   "links": [
+    "Oakland Athletics",
+    "Bill Caudill",
+    "Toronto Blue Jays"
+   ],
+   "score": 10.0,
+   "abouts": [
+    "Bill Caudill",
+    "Oakland Athletics",
+    "Toronto Blue Jays"
+   ],
+   "about": "Bill Caudill",
+   "key": "83a95d6b8003ba23",
+   "headline": "The Oakland Athletics Send Closer Bill Caudill to the Toronto Blue",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bill_Caudill_Oakland_Athletics.jpg",
+    "credit": "Mother's Cookies",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bill_Caudill_Oakland_Athletics.jpg",
+    "alt": "American baseball player (born 1956)",
+    "source": "wikipedia",
+    "of": "Bill Caudill",
+    "w": 228,
+    "h": 296
+   },
+   "extract": "William Holland Caudill is an American former professional baseball pitcher. Caudill was one of the top closers in Major League Baseball (MLB) from 1982 to 1985.",
+   "page": "https://en.wikipedia.org/wiki/Bill_Caudill"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1981",
+   "text": "Larson was traded along with Keith Moreland and Dickie Noles from the Phillies to the Cubs for Mike Krukow on December 8, 1981.",
+   "links": [
+    "Dan Larson"
+   ],
+   "about": "Dan Larson",
+   "score": 39.53436767361035,
+   "abouts": [
+    "Dan Larson"
+   ],
+   "key": "072ace30f93ae419",
+   "headline": "Larson Was Traded Along With Keith Moreland",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Dan_Larson_by_Gage_Skidmore.jpg/960px-Dan_Larson_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dan_Larson_by_Gage_Skidmore.jpg",
+    "alt": "Dan Larson",
+    "source": "commons",
+    "of": "Dan Larson",
+    "w": 1713,
+    "h": 2096
+   },
+   "extract": "Daniel James Larson is an American former Major League Baseball pitcher. Larson pitched in all or parts of seven seasons from 1976 and 1982.",
+   "page": "https://en.wikipedia.org/wiki/Dan_Larson"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1977",
+   "text": "Grieve was dealt from the Rangers to the Mets in the first four-team blockbuster deal in Major League Baseball history on December 8, 1977 that also involved the Atlanta Braves, Pittsburgh Pirates and a total of eleven players changing teams.",
+   "links": [
+    "Tom Grieve"
+   ],
+   "about": "Tom Grieve",
+   "score": 34.62656045749824,
+   "abouts": [
+    "Tom Grieve"
+   ],
+   "key": "1fabed37b673fb9a",
+   "headline": "Grieve Was Dealt From the Rangers to the Mets in the First Four-Team",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tom_Grieve.jpg",
+    "credit": "Texas Rangers",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Tom_Grieve.jpg",
+    "alt": "American baseball player and broadcaster (born 1948)",
+    "source": "wikipedia",
+    "of": "Tom Grieve",
+    "w": 366,
+    "h": 448
+   },
+   "extract": "Thomas Alan Grieve is an American former professional baseball player. He played in Major League Baseball from 1970 to 1979 for the Washington Senators / Texas Rangers, New York Mets and St. Louis Cardinals. He was nicknamed \"TAG\", which are his initials, and most notably as \"Mr. Ranger\", as he was a member of the…",
+   "page": "https://en.wikipedia.org/wiki/Tom_Grieve"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1975",
+   "text": "The San Francisco Giants trade left-hander Pete Falcone to the St. Louis Cardinals for former Gold Glove third baseman Ken Reitz. The trade is made by the Giants' acting general manager, Spec Richardson, hired by the National League to oversee the team's operation while it's being sold. In September, the Senior Circuit had advanced $500,000 to embattled longtime owner Horace Stoneham to keep the Giants afloat.",
+   "links": [
+    "San Francisco Giants",
+    "Pete Falcone",
+    "St. Louis Cardinals"
+   ],
+   "score": 47.0,
+   "abouts": [
+    "Pete Falcone",
+    "San Francisco Giants",
+    "St. Louis Cardinals"
+   ],
+   "about": "Pete Falcone",
+   "key": "9d20962723ea4ab9",
+   "headline": "The San Francisco Giants Trade Left-Hander Pete Falcone to the St",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Pete_Falcone_-_St._Louis_Cardinals.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pete_Falcone_-_St._Louis_Cardinals.jpg",
+    "alt": "American baseball player (born 1953)",
+    "source": "wikipedia",
+    "of": "Pete Falcone",
+    "w": 206,
+    "h": 195
+   },
+   "extract": "Peter Frank Falcone is an American former professional baseball pitcher for the San Francisco Giants, St. Louis Cardinals, New York Mets, and Atlanta Braves.",
+   "page": "https://en.wikipedia.org/wiki/Pete_Falcone"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1971",
+   "text": "The California Angels fill their managerial vacancy with Del Rice, former MLB catcher and coach, who has been managing the club's Triple-A Salt Lake City affiliate.",
+   "links": [
+    "Los Angeles Angels",
+    "Del Rice",
+    "Triple-A (baseball)"
+   ],
+   "score": 22.0,
+   "abouts": [
+    "Del Rice",
+    "Triple-A (baseball)",
+    "Los Angeles Angels"
+   ],
+   "about": "Del Rice",
+   "key": "5350dc2bd8a5260c",
+   "headline": "The California Angels Fill Their Managerial Vacancy With Del Rice",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Del_Rice_1953.jpg",
+    "credit": "Bowman Gum",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Del_Rice_1953.jpg",
+    "alt": "American baseball player and manager (1922–1983)",
+    "source": "wikipedia",
+    "of": "Del Rice",
+    "w": 250,
+    "h": 395
+   },
+   "extract": "Delbert W. Rice Jr. was an American professional baseball player, coach and manager. He played for 17 seasons as a catcher in Major League Baseball from 1945 to 1961, most notably for the St. Louis Cardinals. Although Rice was a relatively weak hitter, he sustained a lengthy career in the major leagues due to his…",
+   "page": "https://en.wikipedia.org/wiki/Del_Rice"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1961",
+   "text": "The fledgling New York Mets purchase the contract of future Hall-of-Fame centerfielder Richie Ashburn from the Chicago Cubs. In 1962, Ashburn, 35, will bat .306 in 135 games as a Met during his final MLB season.",
+   "links": [
+    "New York Mets",
+    "Richie Ashburn",
+    "Chicago Cubs"
+   ],
+   "score": 10.0,
+   "abouts": [
+    "Richie Ashburn",
+    "New York Mets",
+    "Chicago Cubs"
+   ],
+   "about": "Richie Ashburn",
+   "key": "5befcb0c214722b2",
+   "headline": "The Fledgling New York Mets Purchase the Contract of Future",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Richie_Ashburn_1953.jpg",
+    "credit": "Bowman Gum",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Richie_Ashburn_1953.jpg",
+    "alt": "American baseball player and broadcaster (1927–1997)",
+    "source": "wikipedia",
+    "of": "Richie Ashburn",
+    "w": 252,
+    "h": 390
+   },
+   "extract": "Don Richard Ashburn, also known by the nicknames \"Putt-Putt\", \"the Tilden Flash\", and \"Whitey\", was an American professional baseball player and television sports commentator. He played in Major League Baseball as a center fielder from 1948 to 1962, most prominently as a member of the Philadelphia Phillies, where he…",
+   "page": "https://en.wikipedia.org/wiki/Richie_Ashburn"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1954",
+   "text": "The St. Louis Cardinals deal veteran starting pitcher Gerry Staley and third baseman and 1954 All-Star Ray Jablonski to the Cincinnati Redlegs for relief pitcher Frank Smith, who finished second in the National League with 20 saves during 1954.",
+   "links": [
+    "St. Louis Cardinals",
+    "Gerry Staley",
+    "1954 Major League Baseball All-Star Game"
+   ],
+   "score": 32.13255630682288,
+   "abouts": [
+    "1954 Major League Baseball All-Star Game",
+    "Gerry Staley",
+    "St. Louis Cardinals"
+   ],
+   "about": "1954 Major League Baseball All-Star Game",
+   "key": "7cb90c8ffd6d2023",
+   "headline": "The St. Louis Cardinals Deal Veteran Starting Pitcher Gerry Staley",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Gerry_Staley_1953.jpg",
+    "credit": "Bowman Gum",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Gerry_Staley_1953.jpg",
+    "alt": "American baseball player (1920–2008)",
+    "source": "wikipedia",
+    "of": "Gerry Staley",
+    "w": 251,
+    "h": 390
+   },
+   "extract": "The 1954 Major League Baseball All-Star Game was the 21st playing of the midsummer classic between the all-stars of the American League (AL) and National League (NL), the two leagues comprising Major League Baseball. The game was held on July 13, 1954, at Cleveland Municipal Stadium in Cleveland, Ohio, the home of the…",
+   "page": "https://en.wikipedia.org/wiki/1954_Major_League_Baseball_All-Star_Game"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1948",
+   "text": "The Pittsburgh Pirates trade young pitcher Cal McLish and three-time NL All-Star third baseman Frankie Gustine to the Chicago Cubs for southpaw Cliff Chambers and catcher Clyde McCullough.",
+   "links": [
+    "Pittsburgh Pirates",
+    "Cal McLish",
+    "Major League Baseball All-Star Game"
+   ],
+   "score": 25.0,
+   "abouts": [
+    "Cal McLish",
+    "Major League Baseball All-Star Game",
+    "Pittsburgh Pirates"
+   ],
+   "about": "Cal McLish",
+   "key": "bc60c766e66368c3",
+   "headline": "The Pittsburgh Pirates Trade Young Pitcher Cal McLish",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cal_McLish_1954_%28improved%29.jpg",
+    "credit": "Unknown",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cal_McLish_1954_(improved).jpg",
+    "alt": "American baseball player (1925–2010)",
+    "source": "wikipedia",
+    "of": "Cal McLish",
+    "w": 586,
+    "h": 1021
+   },
+   "extract": "Calvin Coolidge Julius Caesar Tuskahoma McLish, nicknamed \"Bus\", was an American professional baseball pitcher and coach, who played in Major League Baseball (MLB) between 1944 and 1964 for seven different teams including four seasons with the Cleveland Indians and three seasons with the Philadelphia Phillies. He was…",
+   "page": "https://en.wikipedia.org/wiki/Cal_McLish"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1947",
+   "text": "On December 8, 1947, Lombardi was traded, along with Hal Gregg and Dixie Walker, to Pittsburgh for Gene Mauch, Billy Cox and Preacher Roe.",
+   "links": [
+    "Vic Lombardi"
+   ],
+   "about": "Vic Lombardi",
+   "score": 25.0,
+   "abouts": [
+    "Vic Lombardi"
+   ],
+   "key": "7b7ff375e2b3f7a2",
+   "headline": "Lombardi Was Traded, Along With Hal Gregg and Dixie Walker",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Vic_Lombardi_1956.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vic_Lombardi_1956.jpg",
+    "alt": "American baseball player (1922–1997)",
+    "source": "wikipedia",
+    "of": "Vic Lombardi",
+    "w": 159,
+    "h": 246
+   },
+   "extract": "Victor Alvin Lombardi was an American pitcher in Major League Baseball. He pitched from 1945 to 1950 with the Brooklyn Dodgers and Pittsburgh Pirates. He was the starting pitcher in two games of the 1947 World Series for the Dodgers. On December 8, 1947, Lombardi was traded, along with Hal Gregg and Dixie Walker, to…",
+   "page": "https://en.wikipedia.org/wiki/Vic_Lombardi"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1945",
+   "text": "Veteran infielder Tony Cuccinello draws his unconditional release from the Chicago White Sox. Cuccinello, 38, finished an excruciatingly close second to Snuffy Stirnweiss in the contest for the 1945 American League batting title.",
+   "links": [
+    "Tony Cuccinello",
+    "Chicago White Sox",
+    "Snuffy Stirnweiss"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Tony Cuccinello",
+    "Snuffy Stirnweiss",
+    "Chicago White Sox"
+   ],
+   "about": "Tony Cuccinello",
+   "key": "54d12fd6a5f743a5",
+   "headline": "Veteran Infielder Tony Cuccinello Draws His Unconditional Release",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Snuffy_Stirnweiss_1948.jpg",
+    "credit": "Bowman Gum",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Snuffy_Stirnweiss_1948.jpg",
+    "alt": "American baseball player (1918–1958)",
+    "source": "wikipedia",
+    "of": "Snuffy Stirnweiss",
+    "w": 207,
+    "h": 250
+   },
+   "extract": "Anthony Francis Cuccinello was an American professional baseball second baseman and third baseman, then a longtime coach. He played in Major League Baseball (MLB) for the Cincinnati Reds, Brooklyn Dodgers, Boston Bees / Braves, New York Giants and Chicago White Sox between 1930 and 1945. He was the older brother and…",
+   "page": "https://en.wikipedia.org/wiki/Tony_Cuccinello"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1941",
+   "text": "On the eve of the major-league winter meetings in Chicago—and with the U.S. now at war in the Pacific—Donald Lee Barnes, owner of the St. Louis Browns, abandons his so-far-secret plan to seek American League approval to move his franchise from St. Louis to Los Angeles.",
+   "links": [
+    "Pacific War",
+    "Donald Lee Barnes",
+    "St. Louis Browns"
+   ],
+   "score": 35.0,
+   "abouts": [
+    "Pacific War",
+    "Donald Lee Barnes",
+    "St. Louis Browns"
+   ],
+   "about": "Pacific War",
+   "key": "1eda687feb2dba9e",
+   "headline": "On the Eve of the Major-League Winter Meetings in Chicago—and",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Donald_Barnes_Browns.jpg",
+    "credit": "St. Louis Browns",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Donald_Barnes_Browns.jpg",
+    "alt": "American baseball executive (1894–1962)",
+    "source": "wikipedia",
+    "of": "Donald Lee Barnes",
+    "w": 316,
+    "h": 386
+   },
+   "extract": "Donald Lee Barnes was the owner of the St. Louis Browns of the American League from 1936 through 1944. As a member of American Investment Company and Public Loan Corporation, he originally bought it as head of the syndicate of city sportsmen that bought the team in November 1936 for $325,000.",
+   "page": "https://en.wikipedia.org/wiki/Donald_Lee_Barnes"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1887",
+   "text": "The American Association agrees to increase ticket prices to 50¢ for the 1888 season. The AA will revert to the original 25¢ fee in August after suffering attendance and revenue losses through the season.",
+   "links": [
+    "American Association (1882–1891)"
+   ],
+   "score": 27.091506456598726,
+   "abouts": [
+    "American Association (1882–1891)"
+   ],
+   "about": "American Association (1882–1891)",
+   "key": "6d9ebd7a11f6ab0a",
+   "headline": "The American Association Agrees to Increase Ticket Prices to 50¢",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/1884ReachsAmericanAssociationGuide.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1884ReachsAmericanAssociationGuide.jpg",
+    "alt": "Baseball major league (1882–1891)",
+    "source": "wikipedia",
+    "of": "American Association (1882–1891)",
+    "w": 600,
+    "h": 900
+   },
+   "extract": "The American Association of Base Ball Clubs, known simply as the American Association (AA), was a professional baseball major league that operated from 1882 to 1891. Together with its main competitor, the National League (NL), the AA participated in an early version of the World Series. When the AA folded after the…",
+   "page": "https://en.wikipedia.org/wiki/American_Association_(1882%E2%80%931891)"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1880",
+   "text": "The National League rejects the Washington Nationals bid for membership and accepts the Detroit Wolverines as its newest member.",
+   "links": [
+    "National League (baseball)",
+    "Detroit Wolverines"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "National League (baseball)",
+    "Detroit Wolverines"
+   ],
+   "about": "National League (baseball)",
+   "key": "876e41b5272e69bc",
+   "headline": "The National League Rejects the Washington Nationals Bid",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/1888_Detroit_Wolverines.jpg/960px-1888_Detroit_Wolverines.jpg",
+    "credit": "Hastings, George H., fl. 1885-1896, photographer.",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1888_Detroit_Wolverines.jpg",
+    "alt": "19th-century Major League Baseball team",
+    "source": "wikipedia",
+    "of": "Detroit Wolverines",
+    "w": 1293,
+    "h": 993
+   },
+   "extract": "The National League of Professional Baseball Clubs, known simply as the National League (NL), is the older of two leagues constituting Major League Baseball (MLB) in the United States and Canada, and the world's oldest extant professional team sports league. Founded on February 2, 1876, to replace the National…",
+   "page": "https://en.wikipedia.org/wiki/National_League_(baseball)"
+  }
+ ],
+ "wire": {
+  "count": 570,
+  "items": [
+   {
+    "year": 2006,
+    "text": "Mike Piazza signs with the Athletics",
+    "star": true
+   },
+   {
+    "year": 1987,
+    "text": "Cubs trade Lee Smith to the Red Sox for Al Nipper and Calvin Schiraldi",
+    "star": true
+   },
+   {
+    "year": 1987,
+    "text": "Reds trade Dave Parker to the Athletics for Jose Rijo and Tim Birtsas",
+    "star": true
+   },
+   {
+    "year": 1981,
+    "text": "Fergie Jenkins signs with the Cubs",
+    "star": true
+   },
+   {
+    "year": 1980,
+    "text": "Padres trade Rollie Fingers, Bob Shirley and Gene Tenace to the Cardinals for Terry Kennedy, Steve Swisher, Mike Phillips, John Littlefield, John Urrea, Kim Seaman and Al Olmsted",
+    "star": true
+   },
+   {
+    "year": 1977,
+    "text": "Rangers trade Adrian Devine, Tommy Boggs and Eddie Miller to the Braves",
+    "star": true
+   },
+   {
+    "year": 1961,
+    "text": "Mets buy Richie Ashburn from the Cubs",
+    "star": true
+   },
+   {
+    "year": 1899,
+    "text": "Pirates trade cash, Jack Chesbro, George Fox, John O'Brien and Art Madison to the Colonels for Rube Waddell, Bert Cunningham, Deacon Phillippe, Jack Wadsworth, Chief Zimmer, Tacks Latimer, Tom Messitt, Mike Kelley, Claude Ritchey, Tommy Leach, Fred Clarke and Honus Wagner",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 2009 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "251",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "176",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2005",
+    "note": "40 transactions"
+   }
+  ],
+  "years": [
+   1899,
+   2021
+  ]
+ },
+ "papers": [
+  {
+   "year": 1961,
+   "paper": "Evening star (Washington, D.C.)",
+   "page": 69,
+   "url": "https://www.loc.gov/resource/sn83045462/1961-12-08/ed-1/?sp=69&q=baseball"
+  },
+  {
+   "year": 1954,
+   "paper": "Atlanta daily world (Atlanta, Georgia)",
+   "page": 6,
+   "url": "https://www.loc.gov/resource/sn82015425/1954-12-08/ed-1/?sp=6&q=baseball"
+  }
+ ]
+}
