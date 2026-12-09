@@ -1,0 +1,97 @@
+{
+ "month": 12,
+ "day": 9,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 552,
+  "items": [
+   {
+    "year": 1999,
+    "text": "Harold Baines signs with the Orioles",
+    "star": true
+   },
+   {
+    "year": 1997,
+    "text": "Wade Boggs signs with the Devil Rays",
+    "star": true
+   },
+   {
+    "year": 1997,
+    "text": "Dennis Eckersley signs with the Red Sox",
+    "star": true
+   },
+   {
+    "year": 1992,
+    "text": "Andre Dawson signs with the Red Sox",
+    "star": true
+   },
+   {
+    "year": 1982,
+    "text": "Yankees trade cash, Dave Collins, Fred McGriff and Mike Morgan to the Blue Jays for Dale Murray and Tom Dodd",
+    "star": true
+   },
+   {
+    "year": 1980,
+    "text": "Indians trade Gary Alexander, Victor Cruz, Rafael Vasquez and Bob Owchinko to the Pirates for Bert Blyleven and Manny Sanguillen",
+    "star": true
+   },
+   {
+    "year": 1980,
+    "text": "Cardinals trade Leon Durham and Ken Reitz to the Cubs for Bruce Sutter",
+    "star": true
+   },
+   {
+    "year": 1965,
+    "text": "Reds trade Frank Robinson to the Orioles for Milt Pappas, Jack Baldschun and Dick Simpson",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "3",
+    "note": "most in 1992 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "246",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "186",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1996",
+    "note": "40 transactions"
+   }
+  ],
+  "years": [
+   1918,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}

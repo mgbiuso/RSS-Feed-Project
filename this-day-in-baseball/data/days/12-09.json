@@ -1,0 +1,944 @@
+{
+ "month": 12,
+ "day": 9,
+ "stories": [
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2019",
+   "text": "2019 World Series champion and MVP pitcher Stephen Strasburg re-signs with the Washington Nationals for a seven-year deal worth $245 million making him the highest paid National League pitcher, at the first day of the MLB Winter Meetings in San Diego, California.",
+   "links": [
+    "Stephen Strasburg",
+    "Washington Nationals"
+   ],
+   "score": 130.73930874243618,
+   "abouts": [
+    "Stephen Strasburg",
+    "Washington Nationals"
+   ],
+   "about": "Stephen Strasburg",
+   "key": "914a0308794bdefc",
+   "headline": "2019 World Series Champion and MVP Pitcher Stephen Strasburg Re-Signs",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Stephen_Strasburg_Baltimore_Orioles_vs._Washington_Nationals_at_Nationals_Park%2C_August_9%2C_2020_%28All-Pro_Reels_Photography%29_%2850208669172%29_%28cropped%29.jpg/960px-Stephen_Strasburg_Baltimore_Orioles_vs._Washington_Nationals_at_Nationals_Park%2C_August_9%2C_2020_%28All-Pro_Reels_Photography%29_%2850208669172%29_%28cropped%29.jpg",
+    "credit": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stephen_Strasburg_Baltimore_Orioles_vs._Washington_Nationals_at_Nationals_Park,_August_9,_2020_(All-Pro_Reels_Photography)_(50208669172)_(cropped).jpg",
+    "alt": "American baseball pitcher (born 1988)",
+    "source": "wikipedia",
+    "of": "Stephen Strasburg",
+    "w": 1262,
+    "h": 1347
+   },
+   "extract": "Stephen James Strasburg is an American former professional baseball pitcher who is currently an assistant with the San Diego State Aztecs baseball program. He spent his entire 13-year Major League Baseball (MLB) career with the Washington Nationals. He is a three-time All-Star and the World Series MVP of the Nationals…",
+   "page": "https://en.wikipedia.org/wiki/Stephen_Strasburg",
+   "lead": true
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2018",
+   "text": "Chicago White Sox slugger Harold Baines and Chicago Cubs closer Lee Smith, each of whom were snubbed by the BBWAA, were elected into the Baseball Hall of Fame by the Today's Game Era Committee. Smith was a unanimous choice for the 16-member panel, while Baines received 12 votes, which was the 75% threshold needed. Former outfielder and manager Lou Piniella fell just short with 11 votes.",
+   "links": [
+    "Harold Baines",
+    "Lee Smith (baseball)",
+    "BBWAA"
+   ],
+   "score": 68.45351121643927,
+   "abouts": [
+    "BBWAA",
+    "Harold Baines",
+    "Lee Smith (baseball)"
+   ],
+   "about": "BBWAA",
+   "key": "3ea90042cae6fcd4",
+   "headline": "Chicago White Sox Slugger Harold Baines",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Harold_Baines.jpg/960px-Harold_Baines.jpg",
+    "credit": "Keith Allison",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harold_Baines.jpg",
+    "alt": "American baseball player and coach (born 1959)",
+    "source": "wikipedia",
+    "of": "Harold Baines",
+    "w": 2919,
+    "h": 3013
+   },
+   "extract": "The Baseball Writers' Association of America (BBWAA) is a professional association for journalists writing about Major League Baseball for daily newspapers, magazines, and qualifying websites. The organization was founded in 1908 and is known for its annual awards and voting on membership in the Baseball Hall of Fame.",
+   "page": "https://en.wikipedia.org/wiki/Baseball_Writers'_Association_of_America"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2017",
+   "text": "The New York Yankees obtained outfielder Giancarlo Stanton from the Miami Marlins, agreeing to assume all but $30 million of his 10-year, $295 million contract, while giving up infielder Starlin Castro and the remaining $22 million in his deal along with two minor league prospects. As a result, the Marlins agreed to send the Yankees $30MM in cash if Stanton does not opt out of his contract after the 2020 season.",
+   "links": [
+    "Giancarlo Stanton",
+    "Starlin Castro"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Giancarlo Stanton",
+    "Starlin Castro"
+   ],
+   "about": "Giancarlo Stanton",
+   "key": "a3bad3e814988666",
+   "headline": "The New York Yankees Obtained Outfielder Giancarlo Stanton",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Giancarlo_Stanton_2018.jpg/960px-Giancarlo_Stanton_2018.jpg",
+    "credit": "Keith Allison from Hanover, MD, USA",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giancarlo_Stanton_2018.jpg",
+    "alt": "American baseball player (born 1989)",
+    "source": "wikipedia",
+    "of": "Giancarlo Stanton",
+    "w": 2449,
+    "h": 2892
+   },
+   "extract": "Giancarlo Cruz-Michael Stanton, known until 2012 as Mike Stanton, is an American professional baseball designated hitter and outfielder for the New York Yankees of Major League Baseball (MLB). He has previously played in MLB for the Florida / Miami Marlins. Stanton stands 6 feet 6 inches (1.98 m) tall and weighs 245…",
+   "page": "https://en.wikipedia.org/wiki/Giancarlo_Stanton"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2013",
+   "text": "Managers Joe Torre, Tony La Russa and Bobby Cox are elected to the Hall of Fame, and will be inducted on July 27, 2014. The three managers, who won a combined 7,558 wins and eight World Series, are all unanimously selected by the 16 voters on the Expansion Era Committee.",
+   "links": [
+    "Joe Torre",
+    "Tony La Russa",
+    "Bobby Cox"
+   ],
+   "score": 112.54755526114965,
+   "abouts": [
+    "Bobby Cox",
+    "Joe Torre",
+    "Tony La Russa"
+   ],
+   "about": "Bobby Cox",
+   "key": "3f44a21cac09b2e9",
+   "headline": "Managers Joe Torre, Tony La Russa",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bobby_Cox_signs_autograph_CROPPED.jpg/960px-Bobby_Cox_signs_autograph_CROPPED.jpg",
+    "credit": "Dottie White Delaywaves • contribs",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bobby_Cox_signs_autograph_CROPPED.jpg",
+    "alt": "American baseball player and manager (1941–2026)",
+    "source": "wikipedia",
+    "of": "Bobby Cox",
+    "w": 1712,
+    "h": 1842
+   },
+   "extract": "Robert Joe Cox was an American professional baseball player and manager. He played as a third baseman in Major League Baseball (MLB) for the New York Yankees and managed for the Atlanta Braves and Toronto Blue Jays. He is a member of the National Baseball Hall of Fame. He recorded a 100-win season six times, a record…",
+   "page": "https://en.wikipedia.org/wiki/Bobby_Cox"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2009",
+   "text": "The Pittsburgh Pirates signed Crosby as a free agent on December 9, 2009.",
+   "links": [
+    "Bobby Crosby"
+   ],
+   "about": "Bobby Crosby",
+   "score": 25.75991197728737,
+   "abouts": [
+    "Bobby Crosby"
+   ],
+   "key": "7a5916c72165572a",
+   "headline": "The Pittsburgh Pirates Signed Crosby as a Free Agent on December 9",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Crosby2MIN.jpg",
+    "credit": "User Jlaff on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crosby2MIN.jpg",
+    "alt": "American baseball player & coach (born 1980)",
+    "source": "wikipedia",
+    "of": "Bobby Crosby",
+    "w": 500,
+    "h": 616
+   },
+   "extract": "Robert Edward Crosby is an American former professional baseball infielder and current third base coach for the Athletics of Major League Baseball (MLB). He played in MLB for the Athletics, Pittsburgh Pirates, and Arizona Diamondbacks. The son of former major league infielder Ed Crosby, he batted and threw…",
+   "page": "https://en.wikipedia.org/wiki/Bobby_Crosby"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1987",
+   "text": "Morgan was acquired by the Baltimore Orioles from the Mariners for Ken Dixon at the Winter Meetings on December 9, 1987.",
+   "links": [
+    "Mike Morgan (baseball)"
+   ],
+   "about": "Mike Morgan (baseball)",
+   "score": 38.93071054465409,
+   "abouts": [
+    "Mike Morgan (baseball)"
+   ],
+   "key": "71bc6345c72bec72",
+   "headline": "Morgan Was Acquired by the Baltimore Orioles From the Mariners",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1981_Nashville_Mike_Morgan.jpg",
+    "credit": "M. Alan Loveless",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1981_Nashville_Mike_Morgan.jpg",
+    "alt": "American baseball player (born 1959)",
+    "source": "wikipedia",
+    "of": "Mike Morgan (baseball)",
+    "w": 855,
+    "h": 1060
+   },
+   "extract": "Michael Thomas Morgan is an American former right-handed pitcher in Major League Baseball. He played for 12 different teams over 25 years, and is one of 31 players in baseball history to appear in Major League baseball games in four decades (1978–2002). Upon his retirement, Morgan held the major league record for most…",
+   "page": "https://en.wikipedia.org/wiki/Mike_Morgan_(baseball)"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1986",
+   "text": "At the annual winter meetings, held this year in Hollywood, Florida, American and National league owners approve the sale of two clubs.",
+   "links": [
+    "Hollywood, Florida",
+    "American League",
+    "National League (baseball)"
+   ],
+   "score": 42.365755415653695,
+   "abouts": [
+    "American League",
+    "Hollywood, Florida",
+    "National League (baseball)"
+   ],
+   "about": "American League",
+   "key": "a1d89bf1ce5c4255",
+   "headline": "At the Annual Winter Meetings, Held This Year in Hollywood, Florida",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Teams_of_the_American_League_%282350728586%29.jpg",
+    "credit": "BPL",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teams_of_the_American_League_(2350728586).jpg",
+    "alt": "American League",
+    "source": "commons",
+    "of": "American League",
+    "w": 587,
+    "h": 800
+   },
+   "extract": "The American League of Professional Baseball Clubs, known simply as the American League (AL), is the younger of two leagues constituting Major League Baseball (MLB) in the United States and Canada. It developed from the Western League, a minor league based in the Great Lakes states, which eventually aspired to major…",
+   "page": "https://en.wikipedia.org/wiki/American_League"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1982",
+   "text": "Vukovich was one of five Phillies along with Manny Trillo, Julio Franco, Jerry Willard and Jay Baller who were traded to the Indians for Von Hayes at the Winter Meetings on December 9, 1982.",
+   "links": [
+    "George Vukovich"
+   ],
+   "about": "George Vukovich",
+   "score": 38.56745271546971,
+   "abouts": [
+    "George Vukovich"
+   ],
+   "key": "42502ea3435bcac1",
+   "headline": "Vukovich Was One of Five Phillies Along With Manny Trillo",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/George_Vukovich_-_Philadelphia_Phillies.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:George_Vukovich_-_Philadelphia_Phillies.jpg",
+    "alt": "American baseball player (born 1956)",
+    "source": "wikipedia",
+    "of": "George Vukovich",
+    "w": 298,
+    "h": 499
+   },
+   "extract": "George Stephen Vukovich is an American former right fielder in Major League Baseball who played for the Philadelphia Phillies and Cleveland Indians in all or part of six seasons from 1980 to 1985. Listed at 6' 0\" (1.83 m), 198 lb. (90 kg), Vukovich batted left handed and threw right handed. He was born in Chicago.",
+   "page": "https://en.wikipedia.org/wiki/George_Vukovich"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1977",
+   "text": "Oglivie was acquired by the Brewers from the Tigers for Jim Slaton and Rich Folkers at the Winter Meetings on December 9, 1977.",
+   "links": [
+    "Ben Oglivie"
+   ],
+   "about": "Ben Oglivie",
+   "score": 41.01933317142492,
+   "abouts": [
+    "Ben Oglivie"
+   ],
+   "key": "0659e5fbfa4bbedc",
+   "headline": "Oglivie Was Acquired by the Brewers From the Tigers for Jim Slaton",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ben_Oglivie_Milwaukee_Brewers.jpg",
+    "credit": "Milwaukee Brewers",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ben_Oglivie_Milwaukee_Brewers.jpg",
+    "alt": "Panamanian baseball player (born 1949)",
+    "source": "wikipedia",
+    "of": "Ben Oglivie",
+    "w": 460,
+    "h": 577
+   },
+   "extract": "Benjamin Ambrosio Oglivie Palmer is a Panamanian former professional baseball left fielder, who played in Major League Baseball (MLB) for the Boston Red Sox (1971–1973), Detroit Tigers (1974–1977), and Milwaukee Brewers (1978–1986). He also played two seasons in Nippon Professional Baseball (NPB) for the Kintetsu…",
+   "page": "https://en.wikipedia.org/wiki/Ben_Oglivie"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1976",
+   "text": "The Texas Rangers trade outfielder and 1974 American League MVP Jeff Burroughs, 25, to the Atlanta Braves for five players—pitchers Adrian Devine, Roger Moret and Carl Morton and outfielders Ken Henderson and Dave May—and an estimated $250,000.",
+   "links": [
+    "Texas Rangers (baseball)",
+    "Major League Baseball Most Valuable Player Award",
+    "Jeff Burroughs"
+   ],
+   "score": 60.0,
+   "abouts": [
+    "Major League Baseball Most Valuable Player Award",
+    "Jeff Burroughs",
+    "Texas Rangers (baseball)"
+   ],
+   "about": "Major League Baseball Most Valuable Player Award",
+   "key": "1390728869680451",
+   "headline": "The Texas Rangers Trade Outfielder",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jeff_Burroughs_1974.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeff_Burroughs_1974.jpg",
+    "alt": "American baseball player (born 1951)",
+    "source": "wikipedia",
+    "of": "Jeff Burroughs",
+    "w": 352,
+    "h": 430
+   },
+   "extract": "The Major League Baseball Most Valuable Player Award (MVP) is an annual Major League Baseball (MLB) award given to one outstanding player in the American League (AL) and one in the National League (NL). The award has been presented by the Baseball Writers' Association of America (BBWAA) since 1931.",
+   "page": "https://en.wikipedia.org/wiki/Major_League_Baseball_Most_Valuable_Player_Award"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1976",
+   "text": "On December 9, 1976, Burroughs was acquired by the Braves in a five-for-one trade that sent Ken Henderson, Dave May, Roger Moret, Adrian Devine, Carl Morton and $200,000 to the Rangers.",
+   "links": [
+    "Jeff Burroughs"
+   ],
+   "about": "Jeff Burroughs",
+   "score": 37.0,
+   "abouts": [
+    "Jeff Burroughs"
+   ],
+   "key": "386a4890936a9e42",
+   "headline": "Burroughs Was Acquired by the Braves in a Five-for-One Trade",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jeff_Burroughs_1974.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeff_Burroughs_1974.jpg",
+    "alt": "American baseball player (born 1951)",
+    "source": "wikipedia",
+    "of": "Jeff Burroughs",
+    "w": 352,
+    "h": 430
+   },
+   "extract": "Jeffrey Alan Burroughs is an American former professional baseball player. He played as an outfielder in Major League Baseball from 1970 through 1985, for the Washington Senators / Texas Rangers (1970–76), Atlanta Braves (1977–80), Seattle Mariners (1981), Oakland Athletics (1982–84) and Toronto Blue Jays (1985).",
+   "page": "https://en.wikipedia.org/wiki/Jeff_Burroughs"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1975",
+   "text": "The Philadelphia Phillies trade outfielder Mike Anderson to the St. Louis Cardinals for veteran right-hander Ron Reed. Longtime starting pitcher Reed becomes a valuable member of the Phillies' bullpen over the next eight seasons, when the Phillies win five National League East titles, two pennants, and the 1980 World Series—first in franchise history.",
+   "links": [
+    "Philadelphia Phillies",
+    "Mike Anderson (outfielder)",
+    "St. Louis Cardinals"
+   ],
+   "score": 115.0,
+   "abouts": [
+    "Mike Anderson (outfielder)",
+    "Philadelphia Phillies",
+    "St. Louis Cardinals"
+   ],
+   "about": "Mike Anderson (outfielder)",
+   "key": "e5dfb0471572d092",
+   "headline": "The Philadelphia Phillies Trade Outfielder Mike Anderson to the St",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Mike_Anderson_1972.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mike_Anderson_1972.jpg",
+    "alt": "American baseball player (born 1951)",
+    "source": "wikipedia",
+    "of": "Mike Anderson (outfielder)",
+    "w": 332,
+    "h": 260
+   },
+   "extract": "Michael Allen Anderson is an American former professional baseball outfielder. He is the brother of former Major League Baseball (MLB) infielder Kent Anderson.",
+   "page": "https://en.wikipedia.org/wiki/Mike_Anderson_(outfielder)"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1975",
+   "text": "Pruitt was traded along with Stan Thomas from the Rangers to the Indians for John Ellis at the Winter Meetings on December 9, 1975.",
+   "links": [
+    "Ron Pruitt"
+   ],
+   "about": "Ron Pruitt",
+   "score": 35.58635647827882,
+   "abouts": [
+    "Ron Pruitt"
+   ],
+   "key": "80bd860603646285",
+   "headline": "Pruitt Was Traded Along With Stan Thomas From the Rangers",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/1976_Cleveland_Indians_Postcards_Ron_Pruitt.jpg",
+    "credit": "Cleveland Indians / Axel Studio",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1976_Cleveland_Indians_Postcards_Ron_Pruitt.jpg",
+    "alt": "American baseball player (born 1951)",
+    "source": "wikipedia",
+    "of": "Ron Pruitt",
+    "w": 312,
+    "h": 500
+   },
+   "extract": "Ronald Ralph Pruitt is an American former professional baseball player. He played all or part of nine seasons in Major League Baseball for the Texas Rangers (1975), Cleveland Indians, Chicago White Sox (1980) and San Francisco Giants (1982–83). Primarily an outfielder, he also played substantially at catcher.",
+   "page": "https://en.wikipedia.org/wiki/Ron_Pruitt"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1965",
+   "text": "In a franchise-altering transaction, the Orioles acquire slugging outfielder Frank Robinson, 30, from the Cincinnati Reds for pitchers Baldschun and Milt Pappas and outfielder Simpson. Future Hall-of-Famer Robinson will win the \"Triple Crown\" and the MVP Award in the American League in 1966, and lead the Orioles to their first-ever World Series title.",
+   "links": [
+    "Baltimore Orioles",
+    "Frank Robinson",
+    "Cincinnati Reds"
+   ],
+   "score": 112.0,
+   "abouts": [
+    "Frank Robinson",
+    "Baltimore Orioles",
+    "Cincinnati Reds"
+   ],
+   "about": "Frank Robinson",
+   "key": "bc8f92c7da54528d",
+   "headline": "In a Franchise-Altering Transaction",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Frank_Robinson_1961.jpg/960px-Frank_Robinson_1961.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Frank_Robinson_1961.jpg",
+    "alt": "American baseball player and manager (1935–2019)",
+    "source": "wikipedia",
+    "of": "Frank Robinson",
+    "w": 2000,
+    "h": 2465
+   },
+   "extract": "Frank Robinson, nicknamed \"the Judge\", was an American professional baseball outfielder and manager in Major League Baseball (MLB) who played for five teams over 21 seasons: the Cincinnati Reds (1956–1965), Baltimore Orioles (1966–1971), Los Angeles Dodgers (1972), California Angels (1973–1974), and Cleveland Indians…",
+   "page": "https://en.wikipedia.org/wiki/Frank_Robinson"
+  },
+  {
+   "src": "onthisday",
+   "kind": "death",
+   "year": "1965",
+   "text": "Branch Rickey, American baseball player and manager (born 1884)",
+   "links": [
+    "Branch Rickey"
+   ],
+   "score": 28.259999999999998,
+   "abouts": [
+    "Branch Rickey"
+   ],
+   "about": "Branch Rickey",
+   "key": "eb1e1ce496eeb688",
+   "headline": "Branch Rickey, American Baseball Player and Manager (Born 1884)",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Branch_Rickey_Cardinals.jpg",
+    "credit": "St. Louis Cardinals - 1941 Team Issue",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Branch_Rickey_Cardinals.jpg",
+    "alt": "American baseball player, manager, and executive (1881–1965)",
+    "source": "wikipedia",
+    "of": "Branch Rickey",
+    "w": 314,
+    "h": 386
+   },
+   "extract": "Wesley Branch Rickey was an American professional baseball catcher, manager, sports executive, and team owner. He was instrumental in breaking the baseball color line by signing black player Jackie Robinson. He also created the framework for the modern minor league farm system, encouraged the major leagues to add new…",
+   "page": "https://en.wikipedia.org/wiki/Branch_Rickey"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1955",
+   "text": "Responding to their ninth consecutive .500-or-below season, the Chicago Cubs begin a revamping of their roster, trading pitcher Don Elston and third baseman Randy Jackson to the Dodgers for pitcher Russ Meyer, third baseman Don Hoak and outfielder Walt Moryn. The Cubs also release veteran outfielder Frankie Baumholtz.",
+   "links": [
+    "Chicago Cubs",
+    "Don Elston",
+    "Randy Jackson (baseball)"
+   ],
+   "score": 10.0,
+   "abouts": [
+    "Don Elston",
+    "Randy Jackson (baseball)",
+    "Chicago Cubs"
+   ],
+   "about": "Don Elston",
+   "key": "5b9fc79053b3ad3c",
+   "headline": "Responding to Their Ninth Consecutive .500-or-Below Season",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Don_Elston_1964.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Don_Elston_1964.jpg",
+    "alt": "American baseball player (1929–1995)",
+    "source": "wikipedia",
+    "of": "Don Elston",
+    "w": 295,
+    "h": 375
+   },
+   "extract": "Donald Ray Elston was an American relief pitcher who appeared in 450 games in Major League Baseball, all but one of them as a member of the Chicago Cubs. Elston batted and threw right-handed, stood 6 feet (1.8 m) tall and weighed 165 pounds (75 kg). He was born in Campbellstown, Ohio, and attended Camden High School.…",
+   "page": "https://en.wikipedia.org/wiki/Don_Elston"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1954",
+   "text": "Yogi Berra, Hall-of-Fame catcher of the New York Yankees, wins the 1954 American League Most Valuable Player Award, the second MVP trophy of his career. Larry Doby, centerfielder for the AL champion Cleveland Indians, is the runner-up.",
+   "links": [
+    "Yogi Berra",
+    "New York Yankees",
+    "Major League Baseball Most Valuable Player Award"
+   ],
+   "score": 70.0,
+   "abouts": [
+    "Yogi Berra",
+    "Major League Baseball Most Valuable Player Award",
+    "New York Yankees"
+   ],
+   "about": "Yogi Berra",
+   "key": "7852ca1f62fcbc12",
+   "headline": "Yogi Berra, Hall-of-Fame Catcher of the New York Yankees",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Yogi_Berra_%281957%29_%28cropped%29.jpg/960px-Yogi_Berra_%281957%29_%28cropped%29.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Yogi_Berra_(1957)_(cropped).jpg",
+    "alt": "American baseball player, manager, and coach (1925–2015)",
+    "source": "wikipedia",
+    "of": "Yogi Berra",
+    "w": 1589,
+    "h": 2187
+   },
+   "extract": "Lawrence Peter \"Yogi\" Berra was an American professional baseball catcher who later took on the roles of manager and coach. He played 19 seasons in Major League Baseball (MLB), all but the last for the New York Yankees. He was an 18-time All-Star and won 10 World Series championships as a player—more than any other…",
+   "page": "https://en.wikipedia.org/wiki/Yogi_Berra"
+  },
+  {
+   "src": "yearpage",
+   "kind": "death",
+   "year": "1954",
+   "text": "Bill McGowan, 58, Hall of Fame American League umpire who officiated in 4,425 league games (April 14, 1925 to July 27, 1954), and worked in eight World Series and four All-Star games; did not miss a single inning over 2,541 consecutive games umpired between 1925 and 1942.",
+   "links": [
+    "Bill McGowan",
+    "Umpire (baseball)"
+   ],
+   "score": 20.1685,
+   "abouts": [
+    "Bill McGowan",
+    "Umpire (baseball)"
+   ],
+   "about": "Bill McGowan",
+   "key": "7efc6f15ee66ee87",
+   "headline": "Bill McGowan, 58, Hall of Fame American League Umpire Who Officiated",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bill_McGowan.jpg/960px-Bill_McGowan.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bill_McGowan.jpg",
+    "alt": "American baseball umpire (1896–1954)",
+    "source": "wikipedia",
+    "of": "Bill McGowan",
+    "w": 1365,
+    "h": 2074
+   },
+   "extract": "William Aloysius McGowan was an American umpire in Major League Baseball who worked in the American League from 1925 to 1954. McGowan founded the second umpire school in the United States. He was inducted into the National Baseball Hall of Fame in 1992.",
+   "page": "https://en.wikipedia.org/wiki/Bill_McGowan"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1944",
+   "text": "The New York Yankees obtain 19-year-old right-hander Cuddles Marshall from the Seattle Rainiers of the Pacific Coast League for pitchers Johnny Babich and Dick Hearn.",
+   "links": [
+    "New York Yankees",
+    "Cuddles Marshall",
+    "Seattle Rainiers"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "Cuddles Marshall",
+    "New York Yankees",
+    "Seattle Rainiers"
+   ],
+   "about": "Cuddles Marshall",
+   "key": "1f2da37332fb96dd",
+   "headline": "The New York Yankees Obtain 19-Year-Old Right-Hander Cuddles Marshall",
+   "image": null,
+   "extract": "Clarence Westly Marshall, nicknamed \"Cuddles\", was an American professional baseball pitcher. He played in Major League Baseball as a relief pitcher for the New York Yankees and St. Louis Browns between 1946 and 1950.",
+   "page": "https://en.wikipedia.org/wiki/Cuddles_Marshall"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1943",
+   "text": "First baseman Dolph Camilli, who refused to report to the New York Giants when he was traded to them on July 31, is dealt to the Oakland Oaks of the Pacific Coast League for infielder Bill Rigney, 25, currently in military service. Camilli, 36, is a native of the San Francisco Bay Area.",
+   "links": [
+    "Dolph Camilli",
+    "New York Giants (NL)",
+    "Oakland Oaks (PCL)"
+   ],
+   "score": 35.0,
+   "abouts": [
+    "Dolph Camilli",
+    "New York Giants (NL)",
+    "Oakland Oaks (PCL)"
+   ],
+   "about": "Dolph Camilli",
+   "key": "31025d390842bb6b",
+   "headline": "First Baseman Dolph Camilli, Who Refused to Report to the New York",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/1936DolphCamilli.jpg",
+    "credit": "Goudey",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1936DolphCamilli.jpg",
+    "alt": "American baseball player (1907–1997)",
+    "source": "wikipedia",
+    "of": "Dolph Camilli",
+    "w": 227,
+    "h": 386
+   },
+   "extract": "Adolph Louis Camilli was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the…",
+   "page": "https://en.wikipedia.org/wiki/Dolph_Camilli"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1940",
+   "text": "The Brooklyn Dodgers acquire the Cincinnati Reds' former starting third baseman, Lew Riggs, a 1936 NL All-Star, for veteran second baseman Pep Young.",
+   "links": [
+    "Brooklyn Dodgers",
+    "Cincinnati Reds",
+    "Lew Riggs"
+   ],
+   "score": 22.0,
+   "abouts": [
+    "Lew Riggs",
+    "Brooklyn Dodgers",
+    "Cincinnati Reds"
+   ],
+   "about": "Lew Riggs",
+   "key": "995f5ab00da34c56",
+   "headline": "The Brooklyn Dodgers Acquire the Cincinnati Reds' Former Starting",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Lew_Riggs_Reds.jpg",
+    "credit": "Cincinnati Reds - 1940 Team Issue",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lew_Riggs_Reds.jpg",
+    "alt": "American baseball player (1910–1975)",
+    "source": "wikipedia",
+    "of": "Lew Riggs",
+    "w": 314,
+    "h": 386
+   },
+   "extract": "Lewis Sidney Riggs was an American third baseman for the St. Louis Cardinals (1934), Cincinnati Reds (1935–40), and Brooklyn Dodgers.",
+   "page": "https://en.wikipedia.org/wiki/Lew_Riggs"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1939",
+   "text": "The Detroit Tigers trade Benny McCoy and George Coffman to the Philadelphia A's for Wally Moses. The trade is voided by Commissioner Kenesaw Mountain Landis, and the players return to their original teams on January 14, 1940. The commissioner declared McCoy a free agent because he had been \"hidden\" from other teams.",
+   "links": [
+    "Benny McCoy",
+    "George Coffman",
+    "Wally Moses"
+   ],
+   "score": 35.14691888842605,
+   "abouts": [
+    "Benny McCoy",
+    "George Coffman",
+    "Wally Moses"
+   ],
+   "about": "Benny McCoy",
+   "key": "080c00b538d5a267",
+   "headline": "The Detroit Tigers Trade Benny McCoy",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Slick_Coffman_1940_Play_Ball_card.jpeg",
+    "credit": "Play Ball cards, published by Bowman Gum",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Slick_Coffman_1940_Play_Ball_card.jpeg",
+    "alt": "American baseball player (1910–2003)",
+    "source": "wikipedia",
+    "of": "George Coffman",
+    "w": 273,
+    "h": 321
+   },
+   "extract": "Benjamin Jenison McCoy was a second baseman in Major League Baseball who played for the Detroit Tigers (1938–1939) and Philadelphia Athletics (1940–1941). Listed at 5 ft 9 in (1.75 m). 170 lb., he batted left-handed and threw right-handed. He was born in Jenison, Michigan.",
+   "page": "https://en.wikipedia.org/wiki/Benny_McCoy"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1936",
+   "text": "The Philadelphia A's trade Pinky Higgins to the Boston Red Sox for Billy Werber.",
+   "links": [
+    "Pinky Higgins",
+    "Billy Werber"
+   ],
+   "score": 38.01029995663981,
+   "abouts": [
+    "Billy Werber",
+    "Pinky Higgins"
+   ],
+   "about": "Billy Werber",
+   "key": "e8d4097b6adcfe7c",
+   "headline": "The Philadelphia A's Trade Pinky Higgins to the Boston Red Sox",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Billy_Werber_Reds.jpg",
+    "credit": "Cincinnati Reds - 1940 Team Issue",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Billy_Werber_Reds.jpg",
+    "alt": "American baseball player (1908–2009)",
+    "source": "wikipedia",
+    "of": "Billy Werber",
+    "w": 313,
+    "h": 386
+   },
+   "extract": "William Murray Werber was an American professional baseball third baseman in Major League Baseball who played for the New York Yankees, Boston Red Sox (1933–1936), Philadelphia Athletics (1937–1938), Cincinnati Reds (1939–1941) and New York Giants (1942). He led American League third basemen in putouts and assists…",
+   "page": "https://en.wikipedia.org/wiki/Billy_Werber"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1935",
+   "text": "The New York Giants trade Roy Parmelee, Phil Weintraub and cash to the St. Louis Cardinals for Burgess Whitehead.",
+   "links": [
+    "Roy Parmelee",
+    "Phil Weintraub",
+    "Burgess Whitehead"
+   ],
+   "score": 35.89488473646585,
+   "abouts": [
+    "Burgess Whitehead",
+    "Roy Parmelee",
+    "Phil Weintraub"
+   ],
+   "about": "Burgess Whitehead",
+   "key": "ab387e0b1c8fcdbe",
+   "headline": "The New York Giants Trade Roy Parmelee, Phil Weintraub",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/RoyParmeleeGoudeycard.jpg",
+    "credit": "Goudey",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:RoyParmeleeGoudeycard.jpg",
+    "alt": "American baseball player (1907–1981)",
+    "source": "wikipedia",
+    "of": "Roy Parmelee",
+    "w": 322,
+    "h": 386
+   },
+   "extract": "Burgess Urquhart \"Whitey\" Whitehead was an American Major League Baseball second baseman from 1933 to 1946. He played for the St. Louis Cardinals, New York Giants, and Pittsburgh Pirates.",
+   "page": "https://en.wikipedia.org/wiki/Burgess_Whitehead"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1931",
+   "text": "At the Winter meetings, owners, worried about the effect the Great Depression will have on baseball, vote to reduce rosters from 25 players, to 23.",
+   "links": [
+    "Great Depression"
+   ],
+   "score": 10.0,
+   "abouts": [
+    "Great Depression"
+   ],
+   "about": "Great Depression",
+   "key": "55bfb2a9fa70298b",
+   "headline": "At the Winter Meetings, Owners",
+   "image": null,
+   "extract": "",
+   "page": ""
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1923",
+   "text": "On a train heading to the winter meetings, baseball executive George Weiss swaps berths with \"Wild Bill\" Donovan, a former major league pitcher and manager. The decision proves fateful, as the train, a 20th Century Limited, crashes. Wiess survives the crash, and Donovan is killed. William F. Baker, the owner of the Philadelphia Phillies, is also on the train, but manages to emerged unscathed.",
+   "links": [],
+   "score": 32.0,
+   "abouts": [],
+   "about": null,
+   "key": "eee3f7f65bfacd44",
+   "headline": "On a Train Heading to the Winter Meetings",
+   "image": null,
+   "extract": "",
+   "page": ""
+  },
+  {
+   "src": "yearpage",
+   "kind": "death",
+   "year": "1923",
+   "text": "Wild Bill Donovan, 47, pitcher who had 25-win seasons with 1901 Brooklyn and 1907 Detroit teams; later managed Highlanders and Phillies",
+   "links": [
+    "Bill Donovan"
+   ],
+   "score": 20.345,
+   "abouts": [
+    "Bill Donovan"
+   ],
+   "about": "Bill Donovan",
+   "key": "9022ce86c93aa122",
+   "headline": "Wild Bill Donovan, 47, Pitcher Who Had 25-Win Seasons",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bill_Donovan.jpeg",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bill_Donovan.jpeg",
+    "alt": "American baseball player and manager (1876–1923)",
+    "source": "wikipedia",
+    "of": "Bill Donovan",
+    "w": 807,
+    "h": 1170
+   },
+   "extract": "William Edward Donovan, nicknamed \"Wild Bill\" and \"Smiling Bill\", was an American right-handed baseball pitcher and manager.",
+   "page": "https://en.wikipedia.org/wiki/Bill_Donovan"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1880",
+   "text": "The National League re-elects William Hulbert as president and adopts several new rules for 1881. Among the new rules are reducing called balls for a walk down to 7 and moving the pitching box back 5 feet to the new distance of 50 feet.",
+   "links": [
+    "National League (baseball)",
+    "William Hulbert"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "National League (baseball)",
+    "William Hulbert"
+   ],
+   "about": "National League (baseball)",
+   "key": "14da2b95c500f27b",
+   "headline": "The National League Re-Elects William Hulbert as President",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/William_Hulbert_Baseball.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:William_Hulbert_Baseball.jpg",
+    "alt": "Co-founder of the National League (1832–1882)",
+    "source": "wikipedia",
+    "of": "William Hulbert",
+    "w": 198,
+    "h": 264
+   },
+   "extract": "The National League of Professional Baseball Clubs, known simply as the National League (NL), is the older of two leagues constituting Major League Baseball (MLB) in the United States and Canada, and the world's oldest extant professional team sports league. Founded on February 2, 1876, to replace the National…",
+   "page": "https://en.wikipedia.org/wiki/National_League_(baseball)"
+  }
+ ],
+ "wire": {
+  "count": 552,
+  "items": [
+   {
+    "year": 1999,
+    "text": "Harold Baines signs with the Orioles",
+    "star": true
+   },
+   {
+    "year": 1997,
+    "text": "Wade Boggs signs with the Devil Rays",
+    "star": true
+   },
+   {
+    "year": 1997,
+    "text": "Dennis Eckersley signs with the Red Sox",
+    "star": true
+   },
+   {
+    "year": 1992,
+    "text": "Andre Dawson signs with the Red Sox",
+    "star": true
+   },
+   {
+    "year": 1982,
+    "text": "Yankees trade cash, Dave Collins, Fred McGriff and Mike Morgan to the Blue Jays for Dale Murray and Tom Dodd",
+    "star": true
+   },
+   {
+    "year": 1980,
+    "text": "Indians trade Gary Alexander, Victor Cruz, Rafael Vasquez and Bob Owchinko to the Pirates for Bert Blyleven and Manny Sanguillen",
+    "star": true
+   },
+   {
+    "year": 1980,
+    "text": "Cardinals trade Leon Durham and Ken Reitz to the Cubs for Bruce Sutter",
+    "star": true
+   },
+   {
+    "year": 1965,
+    "text": "Reds trade Frank Robinson to the Orioles for Milt Pappas, Jack Baldschun and Dick Simpson",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "3",
+    "note": "most in 1992 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "246",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "186",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1996",
+    "note": "40 transactions"
+   }
+  ],
+  "years": [
+   1918,
+   2021
+  ]
+ },
+ "papers": [
+  {
+   "year": 1955,
+   "paper": "The Omaha guide (Omaha, Neb.)",
+   "page": 4,
+   "url": "https://www.loc.gov/resource/sn93062828/1955-12-09/ed-1/?sp=4&q=baseball"
+  },
+  {
+   "year": 1954,
+   "paper": "East Cleveland leader (East Cleveland, Ohio)",
+   "page": 2,
+   "url": "https://www.loc.gov/resource/sn83035682/1954-12-09/ed-1/?sp=2&q=baseball"
+  },
+  {
+   "year": 1944,
+   "paper": "Le messager (Lewiston, Me.)",
+   "page": 4,
+   "url": "https://www.loc.gov/resource/sn83045313/1944-12-09/ed-1/?sp=4&q=baseball"
+  },
+  {
+   "year": 1943,
+   "paper": "Evening star (Washington, D.C.)",
+   "page": 19,
+   "url": "https://www.loc.gov/resource/sn83045462/1943-12-09/ed-1/?sp=19&q=baseball"
+  }
+ ]
+}
