@@ -1,0 +1,97 @@
+{
+ "month": 12,
+ "day": 10,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 539,
+  "items": [
+   {
+    "year": 1998,
+    "text": "Randy Johnson signs with the Diamondbacks",
+    "star": true
+   },
+   {
+    "year": 1984,
+    "text": "Expos trade Gary Carter to the Mets for Hubie Brooks, Mike Fitzgerald, Herm Winningham and Floyd Youmans",
+    "star": true
+   },
+   {
+    "year": 1981,
+    "text": "Padres trade Ozzie Smith and Steve Mura to the Cardinals for Sixto Lezcano and Garry Templeton",
+    "star": true
+   },
+   {
+    "year": 1976,
+    "text": "Pirates trade Richie Zisk and Silvio Martinez to the White Sox for Rich Gossage and Terry Forster",
+    "star": true
+   },
+   {
+    "year": 1975,
+    "text": "Phillies trade Dick Ruthven, Roy Thomas and Alan Bannister to the White Sox for Jim Kaat and Mike Buskey",
+    "star": true
+   },
+   {
+    "year": 1971,
+    "text": "Angels trade Jim Fregosi to the Mets for Nolan Ryan, Don Rose, Leroy Stanton and Frank Estrada",
+    "star": true
+   },
+   {
+    "year": 1963,
+    "text": "Colts trade cash, Jim Golden and Danny Murphy to the White Sox for Nellie Fox",
+    "star": true
+   },
+   {
+    "year": 1935,
+    "text": "Red Sox trade cash, Gordon Rhodes and George Savino to the Athletics for Jimmie Foxx and Johnny Marcum",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "8",
+    "note": "most in 2008 (2)"
+   },
+   {
+    "label": "Trades made",
+    "value": "261",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "148",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2015",
+    "note": "40 transactions"
+   }
+  ],
+  "years": [
+   1897,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2026 regular-season games are not in Retrosheet yet, so 2026 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
