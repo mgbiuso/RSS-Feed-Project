@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 11,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 577,
+  "items": [
+   {
+    "year": 2001,
+    "text": "Indians trade Roberto Alomar, Michael Bacsik and Danny Peoples to the Mets for Matt Lawton, Alex Escobar and Jerrod Riggan",
+    "star": true
+   },
+   {
+    "year": 1995,
+    "text": "Harold Baines signs with the White Sox",
+    "star": true
+   },
+   {
+    "year": 1991,
+    "text": "Carlton Fisk signs with the White Sox",
+    "star": true
+   },
+   {
+    "year": 1973,
+    "text": "Cubs trade Ron Santo to the White Sox for Steve Stone, Ken Frailing and Steve Swisher",
+    "star": true
+   },
+   {
+    "year": 1941,
+    "text": "Giants trade cash, Ken O'Dea, Bill Lohrman and Johnny McCarthy to the Cardinals for Johnny Mize",
+    "star": true
+   },
+   {
+    "year": 1931,
+    "text": "Cardinals trade Burleigh Grimes to the Cubs for Bud Teachout and Hack Wilson",
+    "star": true
+   },
+   {
+    "year": 1929,
+    "text": "Cardinals trade Pete Alexander and Harry McCurdy to the Phillies for Homer Peel and Bob McGraw",
+    "star": true
+   },
+   {
+    "year": 1917,
+    "text": "Cubs trade cash, Mike Prendergast and Pickles Dillhoefer to the Phillies for Pete Alexander and Bill Killefer",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 2006 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "311",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "185",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2014",
+    "note": "56 transactions"
+   }
+  ],
+  "years": [
+   1901,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
