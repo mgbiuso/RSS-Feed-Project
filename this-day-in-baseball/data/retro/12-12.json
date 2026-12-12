@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 12,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 707,
+  "items": [
+   {
+    "year": 1980,
+    "text": "Brewers trade Sixto Lezcano, David Green, Lary Sorensen and Dave LaPoint to the Cardinals for Pete Vuckovich, Rollie Fingers and Ted Simmons",
+    "star": true
+   },
+   {
+    "year": 1968,
+    "text": "Angels trade Ed Kirkpatrick and Dennis Paepke to the Royals for Hoyt Wilhelm",
+    "star": true
+   },
+   {
+    "year": 1941,
+    "text": "Pirates trade Arky Vaughan to the Dodgers for Pete Coscarart, Luke Hamlin, Babe Phelps and Jimmy Wasdell",
+    "star": true
+   },
+   {
+    "year": 1935,
+    "text": "Dodgers trade Tony Cuccinello, Al Lopez, Ray Benge and Bobby Reis to the Braves for Ed Brandt and Randy Moore",
+    "star": true
+   },
+   {
+    "year": 1933,
+    "text": "Red Sox trade cash, Bob Kline and Rabbit Warstler to the Athletics for Lefty Grove, Rube Walberg and Max Bishop",
+    "star": true
+   },
+   {
+    "year": 1932,
+    "text": "Pirates trade Glenn Spencer to the Giants for Freddie Lindstrom",
+    "star": true
+   },
+   {
+    "year": 1908,
+    "text": "Cardinals trade Admiral Schlei, Bugs Raymond and Red Murray to the Giants for Roger Bresnahan",
+    "star": true
+   },
+   {
+    "year": 1903,
+    "text": "Cardinals trade Mordecai Brown and Jack O'Neill to the Cubs for Jack Taylor and Larry McLean",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "168",
+    "note": "most in 2007 (42)"
+   },
+   {
+    "label": "Trades made",
+    "value": "287",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "181",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2007",
+    "note": "60 transactions"
+   }
+  ],
+  "years": [
+   1891,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
