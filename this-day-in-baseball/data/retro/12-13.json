@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 13,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 591,
+  "items": [
+   {
+    "year": 2018,
+    "text": "Indians trade Edwin Encarnacion and cash to the Mariners for Carlos Santana and cash",
+    "star": false
+   },
+   {
+    "year": 2006,
+    "text": "Greg Maddux signs with the Padres",
+    "star": true
+   },
+   {
+    "year": 1983,
+    "text": "Joe Morgan signs with the Athletics",
+    "star": true
+   },
+   {
+    "year": 1962,
+    "text": "Red Sox trade Carroll Hardy to the Colts for Dick Williams",
+    "star": true
+   },
+   {
+    "year": 1956,
+    "text": "Giants trade cash and Dick Littlefield to the Dodgers for Jackie Robinson",
+    "star": true
+   },
+   {
+    "year": 1934,
+    "text": "Reds buy Johnny Mize from the Cardinals",
+    "star": true
+   },
+   {
+    "year": 1930,
+    "text": "Cardinals buy George Sisler from the Braves",
+    "star": true
+   },
+   {
+    "year": 1927,
+    "text": "Browns trade cash, Elam Vangilder and Harry Rice to the Tigers for Heinie Manush and Lu Blue",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 1994 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "210",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "235",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1999",
+    "note": "51 transactions"
+   }
+  ],
+  "years": [
+   1899,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
