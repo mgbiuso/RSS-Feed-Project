@@ -768,5 +768,43 @@
    1884,
    2020
   ]
- }
+ },
+ "papers": [
+  {
+   "year": 1957,
+   "paper": "Evening star (Washington, D.C.)",
+   "page": 21,
+   "url": "https://www.loc.gov/resource/sn83045462/1957-12-16/ed-1/?sp=21&q=baseball"
+  },
+  {
+   "year": 1953,
+   "paper": "Evening star (Washington, D.C.)",
+   "page": 77,
+   "url": "https://www.loc.gov/resource/sn83045462/1953-12-16/ed-1/?sp=77&q=baseball"
+  },
+  {
+   "year": 1947,
+   "paper": "Le messager (Lewiston, Me.)",
+   "page": 6,
+   "url": "https://www.loc.gov/resource/sn83045313/1947-12-16/ed-1/?sp=6&q=baseball"
+  },
+  {
+   "year": 1946,
+   "paper": "Le messager (Lewiston, Me.)",
+   "page": 4,
+   "url": "https://www.loc.gov/resource/sn83045313/1946-12-16/ed-1/?sp=4&q=baseball"
+  },
+  {
+   "year": 1940,
+   "paper": "The Key West citizen (Key West, Fla.)",
+   "page": 3,
+   "url": "https://www.loc.gov/resource/sn83016244/1940-12-16/ed-1/?sp=3&q=baseball"
+  },
+  {
+   "year": 1938,
+   "paper": "Le messager (Lewiston, Me.)",
+   "page": 2,
+   "url": "https://www.loc.gov/resource/sn83045313/1938-12-16/ed-1/?sp=2&q=baseball"
+  }
+ ]
 }
