@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 16,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 480,
+  "items": [
+   {
+    "year": 2017,
+    "text": "Braves trade Matt Kemp to the Dodgers for Scott Kazmir, Brandon McCarthy, Adrian Gonzalez, Charlie Culberson and cash",
+    "star": false
+   },
+   {
+    "year": 2009,
+    "text": "Blue Jays trade cash and Roy Halladay to the Phillies for Kyle Drabek, Michael Taylor and Travis d'Arnaud",
+    "star": true
+   },
+   {
+    "year": 2002,
+    "text": "Twins release David Ortiz",
+    "star": true
+   },
+   {
+    "year": 1998,
+    "text": "Rickey Henderson signs with the Mets",
+    "star": true
+   },
+   {
+    "year": 1982,
+    "text": "Mets trade Charlie Puleo, Lloyd McClendon and Jason Felice to the Reds for Tom Seaver",
+    "star": true
+   },
+   {
+    "year": 1976,
+    "text": "Expos trade Woodie Fryman and Dale Murray to the Reds for Tony Perez and Will McEnaney",
+    "star": true
+   },
+   {
+    "year": 1974,
+    "text": "Catfish Hunter becomes a free agent (Athletics)",
+    "star": true
+   },
+   {
+    "year": 1908,
+    "text": "Braves release Joe Kelley",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 1974 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "169",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "228",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2002",
+    "note": "63 transactions"
+   }
+  ],
+  "years": [
+   1884,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
