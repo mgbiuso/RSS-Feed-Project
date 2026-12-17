@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 17,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 336,
+  "items": [
+   {
+    "year": 2012,
+    "text": "Mets trade R.A. Dickey, Josh Thole and Mike Nickeas to the Blue Jays for John Buck, Travis d'Arnaud, Noah Syndergaard and Wuilmer Becerra",
+    "star": false
+   },
+   {
+    "year": 2011,
+    "text": "Padres trade Mat Latos to the Reds for Yonder Alonso, Edinson Volquez, Brad Boxberger and Yasmani Grandal",
+    "star": false
+   },
+   {
+    "year": 2004,
+    "text": "Adrian Beltre signs with the Mariners",
+    "star": true
+   },
+   {
+    "year": 2004,
+    "text": "Pedro Martinez signs with the Mets",
+    "star": true
+   },
+   {
+    "year": 1993,
+    "text": "Rickey Henderson signs with the Athletics",
+    "star": true
+   },
+   {
+    "year": 1992,
+    "text": "Dave Winfield signs with the Twins",
+    "star": true
+   },
+   {
+    "year": 1935,
+    "text": "Senators trade Heinie Manush to the Red Sox for Carl Reynolds and Roy Johnson",
+    "star": true
+   },
+   {
+    "year": 1932,
+    "text": "Cardinals trade Jim Bottomley to the Reds for Estel Crabtree and Ownie Carroll",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 2002 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "84",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "205",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2015",
+    "note": "26 transactions"
+   }
+  ],
+  "years": [
+   1907,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
