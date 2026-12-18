@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 18,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 421,
+  "items": [
+   {
+    "year": 2014,
+    "text": "Athletics trade Derek Norris, Seth Streich and cash to the Padres for Jesse Hahn and R.J. Alvarez",
+    "star": false
+   },
+   {
+    "year": 2014,
+    "text": "Dodgers trade Matt Kemp, Tim Federowicz and cash to the Padres for Yasmani Grandal, Joe Wieland and Zach Eflin",
+    "star": false
+   },
+   {
+    "year": 2006,
+    "text": "Nationals trade cash and Jose Vidro to the Mariners for Emiliano Fruto and Chris Snelling",
+    "star": false
+   },
+   {
+    "year": 2004,
+    "text": "Cardinals trade Dan Haren, Kiko Calero and Daric Barton to the Athletics for Mark Mulder",
+    "star": false
+   },
+   {
+    "year": 2003,
+    "text": "Yankees trade cash and Chris Hammond to the Athletics for Eduardo Sierra and J.T. Stotts",
+    "star": false
+   },
+   {
+    "year": 1996,
+    "text": "Eddie Murray signs with the Angels",
+    "star": true
+   },
+   {
+    "year": 1991,
+    "text": "Jack Morris signs with the Blue Jays",
+    "star": true
+   },
+   {
+    "year": 1972,
+    "text": "Athletics release Orlando Cepeda",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "6",
+    "note": "most in 1992 (4)"
+   },
+   {
+    "label": "Trades made",
+    "value": "87",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "292",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2013",
+    "note": "37 transactions"
+   }
+  ],
+  "years": [
+   1918,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
