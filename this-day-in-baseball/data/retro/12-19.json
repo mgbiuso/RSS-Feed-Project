@@ -1,0 +1,103 @@
+{
+ "month": 12,
+ "day": 19,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 427,
+  "items": [
+   {
+    "year": 2012,
+    "text": "Ichiro Suzuki signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 2002,
+    "text": "Greg Maddux signs with the Braves",
+    "star": true
+   },
+   {
+    "year": 1997,
+    "text": "Harold Baines signs with the Orioles",
+    "star": true
+   },
+   {
+    "year": 1992,
+    "text": "Carlton Fisk becomes a free agent (White Sox)",
+    "star": true
+   },
+   {
+    "year": 1991,
+    "text": "Dave Winfield signs with the Blue Jays",
+    "star": true
+   },
+   {
+    "year": 1989,
+    "text": "Robin Yount signs with the Brewers",
+    "star": true
+   },
+   {
+    "year": 1986,
+    "text": "Jack Morris signs with the Tigers",
+    "star": true
+   },
+   {
+    "year": 1928,
+    "text": "Senators trade Bucky Harris to the Tigers for Jack Warner",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "30",
+    "note": "most in 1992 (26)"
+   },
+   {
+    "label": "Trades made",
+    "value": "92",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "257",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2014",
+    "note": "47 transactions"
+   }
+  ],
+  "years": [
+   1901,
+   2019
+  ]
+ },
+ "people": {
+  "debuts": [
+   {
+    "year": 1926,
+    "name": "Irvin Hufft",
+    "star": false,
+    "seasons": 3
+   }
+  ],
+  "farewells": [],
+  "debutCount": 1,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
