@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 20,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 533,
+  "items": [
+   {
+    "year": 2017,
+    "text": "Rays trade Evan Longoria and cash to the Giants for Christian Arroyo, Denard Span, Matt Krook and Stephen Woods",
+    "star": false
+   },
+   {
+    "year": 2008,
+    "text": "CC Sabathia signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 2005,
+    "text": "White Sox trade Orlando Hernandez, Luis Vizcaino and Chris Young to the Diamondbacks for Javier Vazquez",
+    "star": false
+   },
+   {
+    "year": 2004,
+    "text": "Padres trade cash, Jay Payton, Ramon Vazquez and David Pauley to the Red Sox for Dave Roberts",
+    "star": false
+   },
+   {
+    "year": 1993,
+    "text": "Indians trade cash, Felix Fermin and Reggie Jefferson to the Mariners for Omar Vizquel",
+    "star": false
+   },
+   {
+    "year": 1984,
+    "text": "Yankees trade cash, Steve Kemp and Tim Foli to the Pirates for Dale Berra, Alfonso Pulido and Jay Buhner",
+    "star": false
+   },
+   {
+    "year": 1933,
+    "text": "Senators trade Goose Goslin to the Tigers for John Stone",
+    "star": true
+   },
+   {
+    "year": 1926,
+    "text": "Cardinals trade Rogers Hornsby to the Giants for Frankie Frisch and Jimmy Ring",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "104",
+    "note": "most in 1993 (33)"
+   },
+   {
+    "label": "Trades made",
+    "value": "109",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "249",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1993",
+    "note": "46 transactions"
+   }
+  ],
+  "years": [
+   1888,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
