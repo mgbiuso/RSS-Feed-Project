@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 21,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 700,
+  "items": [
+   {
+    "year": 2018,
+    "text": "Dodgers trade Yasiel Puig, Matt Kemp, Alex Wood, Kyle Farmer and cash to the Reds for Homer Bailey, Jeter Downs and Josiah Gray",
+    "star": false
+   },
+   {
+    "year": 2018,
+    "text": "Athletics trade cash and Emilio Pagan to the Rays",
+    "star": false
+   },
+   {
+    "year": 2007,
+    "text": "Reds trade Josh Hamilton to the Rangers for Edinson Volquez and Danny Herrera",
+    "star": false
+   },
+   {
+    "year": 2000,
+    "text": "Tim Raines signs with the Expos",
+    "star": true
+   },
+   {
+    "year": 1995,
+    "text": "Roberto Alomar signs with the Orioles",
+    "star": true
+   },
+   {
+    "year": 1995,
+    "text": "Alan Trammell becomes a free agent (Tigers)",
+    "star": true
+   },
+   {
+    "year": 1987,
+    "text": "Twins release Steve Carlton",
+    "star": true
+   },
+   {
+    "year": 1927,
+    "text": "Stan Coveleski signs with the Yankees",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "331",
+    "note": "most in 2003 (50)"
+   },
+   {
+    "label": "Trades made",
+    "value": "59",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "237",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2003",
+    "note": "54 transactions"
+   }
+  ],
+  "years": [
+   1891,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
