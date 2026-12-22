@@ -1,0 +1,91 @@
+{
+ "month": 12,
+ "day": 22,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 247,
+  "items": [
+   {
+    "year": 2009,
+    "text": "Yankees trade cash, Melky Cabrera, Michael Dunn and Arodys Vizcaino to the Braves for Javier Vazquez and Boone Logan",
+    "star": false
+   },
+   {
+    "year": 2001,
+    "text": "Indians trade Dave Roberts to the Dodgers for Christian Bridenbaugh and Nial Hughes",
+    "star": false
+   },
+   {
+    "year": 1999,
+    "text": "Padres trade Wally Joyner, Reggie Sanders and Quilvio Veras to the Braves for Bret Boone, Ryan Klesko and Jason Shiell",
+    "star": false
+   },
+   {
+    "year": 1994,
+    "text": "Jack Morris signs with the Reds",
+    "star": true
+   },
+   {
+    "year": 1994,
+    "text": "Giants trade John Burkett to the Rangers for Rich Aurilia and Desi Wilson",
+    "star": false
+   },
+   {
+    "year": 1993,
+    "text": "Tim Raines signs with the White Sox",
+    "star": true
+   },
+   {
+    "year": 1987,
+    "text": "Mariners trade Lee Guetterman, Clay Parker and Wade Taylor to the Yankees for Steve Trout and Henry Cotto",
+    "star": false
+   },
+   {
+    "year": 1982,
+    "text": "Yankees trade Lee Mazzilli to the Pirates for Bubba Holland, Tim Burke, Jose Rivera and Jerry Aubin",
+    "star": false
+   }
+  ],
+  "summary": [
+   {
+    "label": "Trades made",
+    "value": "45",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "177",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1999",
+    "note": "19 transactions"
+   }
+  ],
+  "years": [
+   1913,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
