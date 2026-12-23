@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 23,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 312,
+  "items": [
+   {
+    "year": 2011,
+    "text": "Cubs trade Sean Marshall to the Reds for Travis Wood, Dave Sappelt and Ronald Torreyes",
+    "star": false
+   },
+   {
+    "year": 2011,
+    "text": "Athletics trade Gio Gonzalez and Robert Gilliam to the Nationals for Brad Peacock, Tom Milone, Derek Norris and A.J. Cole",
+    "star": false
+   },
+   {
+    "year": 1994,
+    "text": "Harold Baines signs with the Orioles",
+    "star": true
+   },
+   {
+    "year": 1990,
+    "text": "White Sox trade Ivan Calderon and Barry Jones to the Expos for Tim Raines and Jeff Carter",
+    "star": true
+   },
+   {
+    "year": 1958,
+    "text": "Phillies trade Rip Repulski, Jim Golden and Gene Snyder to the Dodgers for Sparky Anderson",
+    "star": true
+   },
+   {
+    "year": 1926,
+    "text": "Eddie Collins signs with the Athletics",
+    "star": true
+   },
+   {
+    "year": 1915,
+    "text": "Giants buy Edd Roush from the Peppers",
+    "star": true
+   },
+   {
+    "year": 1915,
+    "text": "Giants buy Bill McKechnie from the Peppers",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "35",
+    "note": "most in 1994 (34)"
+   },
+   {
+    "label": "Trades made",
+    "value": "47",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "173",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1994",
+    "note": "38 transactions"
+   }
+  ],
+  "years": [
+   1888,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
