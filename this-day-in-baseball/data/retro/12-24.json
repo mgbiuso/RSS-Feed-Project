@@ -1,0 +1,91 @@
+{
+ "month": 12,
+ "day": 24,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 73,
+  "items": [
+   {
+    "year": 2020,
+    "text": "Nationals trade Eddy Yean and Wil Crowe to the Pirates for Josh Bell",
+    "star": false
+   },
+   {
+    "year": 1992,
+    "text": "Dodgers trade Tim Barker to the Expos for Tim Wallach",
+    "star": false
+   },
+   {
+    "year": 1986,
+    "text": "Reggie Jackson signs with the Athletics",
+    "star": true
+   },
+   {
+    "year": 1986,
+    "text": "Yankees trade Bill Lindsey to the White Sox",
+    "star": false
+   },
+   {
+    "year": 1949,
+    "text": "Braves trade cash, Jim Russell and Ed Sauer to the Dodgers for Luis Olmo",
+    "star": false
+   },
+   {
+    "year": 1940,
+    "text": "Senators trade Joe Krakauskas to the Indians for Ben Chapman",
+    "star": false
+   },
+   {
+    "year": 1914,
+    "text": "Braves trade cash to the Phillies for Sherry Magee",
+    "star": false
+   },
+   {
+    "year": 1905,
+    "text": "Indians trade Red Donahue to the Tigers for Happy Townsend",
+    "star": false
+   }
+  ],
+  "summary": [
+   {
+    "label": "Trades made",
+    "value": "22",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "46",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2013",
+    "note": "5 transactions"
+   }
+  ],
+  "years": [
+   1905,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
