@@ -1,0 +1,93 @@
+{
+ "month": 12,
+ "day": 25,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 20,
+  "items": [
+   {
+    "year": 2016,
+    "text": "Brian Bogusevic signs with the Red Sox",
+    "star": false
+   },
+   {
+    "year": 2012,
+    "text": "Jaye Chapman signs with the Cubs",
+    "star": false
+   },
+   {
+    "year": 2012,
+    "text": "Zach Putnam signs with the Cubs",
+    "star": false
+   },
+   {
+    "year": 2009,
+    "text": "Jason Botts signs with the White Sox",
+    "star": false
+   },
+   {
+    "year": 2008,
+    "text": "Scott Mathieson signs with the Phillies",
+    "star": false
+   },
+   {
+    "year": 2005,
+    "text": "Tim Salmon signs with the Angels",
+    "star": false
+   },
+   {
+    "year": 2004,
+    "text": "Brian Falkenborg signs with the Padres",
+    "star": false
+   },
+   {
+    "year": 1880,
+    "text": "Jim O'Rourke signs with the Bisons",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Signings",
+    "value": "17",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1984",
+    "note": "3 transactions"
+   }
+  ],
+  "years": [
+   1880,
+   2016
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [
+   {
+    "year": 1933,
+    "name": "Clements",
+    "star": false,
+    "seasons": 1
+   }
+  ],
+  "debutCount": 0,
+  "farewellCount": 1,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
