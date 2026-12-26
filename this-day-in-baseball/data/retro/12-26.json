@@ -1,0 +1,91 @@
+{
+ "month": 12,
+ "day": 26,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 102,
+  "items": [
+   {
+    "year": 2017,
+    "text": "CC Sabathia signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 2012,
+    "text": "Red Sox trade Mark Melancon, Ivan De Jesus, Stolmy Pimentel and Jerry Sands to the Pirates for Joel Hanrahan and Brock Holt",
+    "star": false
+   },
+   {
+    "year": 2008,
+    "text": "Randy Johnson signs with the Giants",
+    "star": true
+   },
+   {
+    "year": 1995,
+    "text": "Orioles trade Curtis Goodwin and Trovin Valdez to the Reds for David Wells",
+    "star": false
+   },
+   {
+    "year": 1953,
+    "text": "Braves trade cash, Sid Gordon, Max Surkont, Sam Jethroe, Curt Raydon, Fred Waters and Larry Lassalle to the Pirates for Danny O'Connell",
+    "star": false
+   },
+   {
+    "year": 1919,
+    "text": "Yankees buy Babe Ruth from the Red Sox",
+    "star": true
+   },
+   {
+    "year": 1917,
+    "text": "Phillies trade Dode Paskert to the Cubs for Cy Williams",
+    "star": false
+   },
+   {
+    "year": 1904,
+    "text": "Red Sox trade cash and George Stone to the Browns for Jesse Burkett",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Trades made",
+    "value": "28",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "67",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2012",
+    "note": "11 transactions"
+   }
+  ],
+  "years": [
+   1886,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
