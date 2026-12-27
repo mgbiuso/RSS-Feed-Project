@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 27,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 112,
+  "items": [
+   {
+    "year": 2019,
+    "text": "Hyun-Jin Ryu signs with the Blue Jays",
+    "star": false
+   },
+   {
+    "year": 2010,
+    "text": "Dodgers trade Chin-lung Hu to the Mets for Mike Antonini",
+    "star": false
+   },
+   {
+    "year": 2005,
+    "text": "Diamondbacks trade Troy Glaus and Sergio Santos to the Blue Jays for Miguel Batista and Orlando Hudson",
+    "star": false
+   },
+   {
+    "year": 2001,
+    "text": "Angels trade Mo Vaughn to the Mets for Kevin Appier",
+    "star": false
+   },
+   {
+    "year": 2001,
+    "text": "Rockies trade Ender Chavez to the Mets",
+    "star": false
+   },
+   {
+    "year": 1985,
+    "text": "Expos trade Gary Lucas to the Angels for Luis Sanchez and Tim Arnold",
+    "star": false
+   },
+   {
+    "year": 1939,
+    "text": "Cubs trade cash, Steve Mesner and Gene Lillard to the Cardinals for Ken Raffensberger",
+    "star": false
+   },
+   {
+    "year": 1939,
+    "text": "Giants trade Alex Kampouris and Tom Padden to the Yankees",
+    "star": false
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "1",
+    "note": "most in 1997 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "21",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "75",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2001",
+    "note": "9 transactions"
+   }
+  ],
+  "years": [
+   1889,
+   2019
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
