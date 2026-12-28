@@ -1,0 +1,628 @@
+{
+ "month": 12,
+ "day": 28,
+ "stories": [
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1970",
+   "text": "The Montreal Expos acquire second baseman Ron Hunt from the San Francisco Giants for first baseman Dave McDonald. As an Expo for just short of four full seasons, Hunt will continue his streak of leading the National League in being hit by a pitch into 1974, including an MLB-record 50 HBPs in 1971.",
+   "links": [
+    "Montreal Expos",
+    "Ron Hunt",
+    "San Francisco Giants"
+   ],
+   "score": 57.0,
+   "abouts": [
+    "Ron Hunt",
+    "Montreal Expos",
+    "San Francisco Giants"
+   ],
+   "about": "Ron Hunt",
+   "key": "1b53b6b43827b22a",
+   "headline": "The Montreal Expos Acquire Second Baseman Ron Hunt From the San",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ron_Hunt_Mets.jpg",
+    "credit": "New York Mets",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ron_Hunt_Mets.jpg",
+    "alt": "American baseball player (1941–2026)",
+    "source": "wikipedia",
+    "of": "Ron Hunt",
+    "w": 630,
+    "h": 900
+   },
+   "extract": "Ronald Kenneth Hunt was an American professional baseball second baseman. He played 12 seasons in Major League Baseball from 1963 to 1974 for the New York Mets, Los Angeles Dodgers, San Francisco Giants, Montreal Expos, and St. Louis Cardinals. Hunt batted and threw right-handed.",
+   "page": "https://en.wikipedia.org/wiki/Ron_Hunt",
+   "lead": true
+  },
+  {
+   "src": "yearpage",
+   "kind": "death",
+   "year": "2017",
+   "text": "Al Luplow, 78, outfielder who played for the Cleveland Indians, New York Mets, and Pittsburgh Pirates over seven seasons from 1961 to 1967.",
+   "links": [
+    "Al Luplow"
+   ],
+   "score": 20.054,
+   "abouts": [
+    "Al Luplow"
+   ],
+   "about": "Al Luplow",
+   "key": "3787610fc5f21e85",
+   "headline": "Al Luplow, 78, Outfielder Who Played for the Cleveland Indians",
+   "image": null,
+   "extract": "Alvin David Luplow Jr. was an American professional baseball outfielder. A native of Saginaw, Michigan, he played in Major League Baseball from 1961 through 1967 for the Cleveland Indians, New York Mets and Pittsburgh Pirates.",
+   "page": "https://en.wikipedia.org/wiki/Al_Luplow"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2012",
+   "text": "Cleveland Indians owner Larry Dolan sold SportsTime Ohio to Fox Sports Networks on December 28, 2012, and it was rebranded as Fox SportsTime Ohio on April 1, 2013.",
+   "links": [
+    "2013 Major League Baseball season"
+   ],
+   "about": "2013 Major League Baseball season",
+   "score": 27.281070776789946,
+   "abouts": [
+    "2013 Major League Baseball season"
+   ],
+   "key": "edb2e8516b7fdadb",
+   "headline": "Cleveland Indians Owner Larry Dolan Sold SportsTime Ohio to Fox",
+   "image": null,
+   "extract": "The 2013 Major League Baseball season started on March 31 with a Sunday night game between the Texas Rangers and the Houston Astros. Opening Day for most clubs was a day later on April 1. The regular season ended on September 30, extended one day for a one-game playoff between the Tampa Bay Rays and the Texas Rangers…",
+   "page": "https://en.wikipedia.org/wiki/2013_Major_League_Baseball_season"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2011",
+   "text": "On December 28, 2011, Bailey and Ryan Sweeney were traded from Oakland to the Boston Red Sox for Josh Reddick and two minor leaguers.",
+   "links": [
+    "Andrew Bailey (baseball)"
+   ],
+   "about": "Andrew Bailey (baseball)",
+   "score": 50.25189878130729,
+   "abouts": [
+    "Andrew Bailey (baseball)"
+   ],
+   "key": "61fa5e8d9675eaa9",
+   "headline": "Bailey and Ryan Sweeney Were Traded From Oakland to the Boston Red",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Andrew_Bailey_on_June_15%2C_2013.jpg/960px-Andrew_Bailey_on_June_15%2C_2013.jpg",
+    "credit": "Keith Allison on Flickr",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrew_Bailey_on_June_15,_2013.jpg",
+    "alt": "American baseball player and coach (born 1984)",
+    "source": "wikipedia",
+    "of": "Andrew Bailey (baseball)",
+    "w": 1629,
+    "h": 2166
+   },
+   "extract": "Andrew Scott Bailey is an American former professional baseball pitcher and current pitching coach for the Boston Red Sox of Major League Baseball (MLB). As a player, he played in MLB for the Oakland Athletics, Los Angeles Angels, Red Sox, New York Yankees, and Philadelphia Phillies. He played college baseball for…",
+   "page": "https://en.wikipedia.org/wiki/Andrew_Bailey_(baseball)"
+  },
+  {
+   "src": "yearpage",
+   "kind": "death",
+   "year": "2010",
+   "text": "Bill Lajoie, 76, former scouting director who became general manager of Detroit Tigers (1984–1990), playing an integral role in building 1984 World Series championship team and 1987 division champions.",
+   "links": [
+    "Bill Lajoie"
+   ],
+   "score": 20.146,
+   "abouts": [
+    "Bill Lajoie"
+   ],
+   "about": "Bill Lajoie",
+   "key": "56c08df066fe5092",
+   "headline": "Bill Lajoie, 76, Former Scouting Director Who Became General Manager",
+   "image": null,
+   "extract": "William Richard Lajoie was an American professional baseball player, manager, scout and front-office executive. The general manager of the Detroit Tigers of Major League Baseball from 1984 to 1990, he helped to build, then served as GM of, the world champion 1984 Tigers.",
+   "page": "https://en.wikipedia.org/wiki/Bill_Lajoie"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "2009",
+   "text": "On December 28, 2009, Bailey signed a minor league contract with the Arizona Diamondbacks with an invitation to spring training.",
+   "links": [
+    "Jeff Bailey"
+   ],
+   "about": "Jeff Bailey",
+   "score": 20.0,
+   "abouts": [
+    "Jeff Bailey"
+   ],
+   "key": "d903ec0513a422c1",
+   "headline": "Bailey Signed a Minor League Contract",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Jeff_Bailey_on_June_30%2C_2009.jpg/960px-Jeff_Bailey_on_June_30%2C_2009.jpg",
+    "credit": "Keith Allison on Flickr",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeff_Bailey_on_June_30,_2009.jpg",
+    "alt": "American baseball player (born 1978)",
+    "source": "wikipedia",
+    "of": "Jeff Bailey",
+    "w": 2396,
+    "h": 3185
+   },
+   "extract": "Jeffrey Todd Bailey is an American former professional baseball first baseman, outfielder, and designated hitter. He formerly played catcher until a throwing disorder prompted him to change positions. Bailey grew up in Kelso, Washington and graduated from Kelso High School.",
+   "page": "https://en.wikipedia.org/wiki/Jeff_Bailey"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "2007",
+   "text": "Retired major league catcher Jim Leyritz drove his sport utility vehicle through a red light in Fort Lauderdale, Florida, crashing into Fredia Ann Veitch's car and killing her. Blood-test results showed Leyritz's blood alcohol content three hours after the crash was 0.14 percent, above Florida's legal limit of 0.08.",
+   "links": [
+    "Major League Baseball",
+    "catcher",
+    "Jim Leyritz"
+   ],
+   "score": 45.0,
+   "abouts": [
+    "catcher",
+    "Jim Leyritz",
+    "Major League Baseball"
+   ],
+   "about": "catcher",
+   "key": "fb7d2d1a2ef4d028",
+   "headline": "Retired Major League Catcher Jim Leyritz Drove His Sport Utility",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Baseball_catcher.jpg",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baseball_catcher.jpg",
+    "alt": "Defensive position in baseball and softball played behind home plate, facing the field",
+    "source": "wikipedia",
+    "of": "catcher",
+    "w": 579,
+    "h": 600
+   },
+   "extract": "Catcher is a position in baseball and softball. When a batter takes their turn to hit, the catcher crouches behind home plate, in front of the (home) umpire and receives the ball from the pitcher. In addition to this primary duty, the catcher is also called upon to master many other skills in order to field the…",
+   "page": "https://en.wikipedia.org/wiki/Catcher"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1995",
+   "text": "On December 28, 1995, the White Sox traded Raines to the New York Yankees for future considerations; in February 1996, the teams agreed on Blaise Kozeniewski as the return.",
+   "links": [
+    "Tim Raines"
+   ],
+   "about": "Tim Raines",
+   "score": 25.0,
+   "abouts": [
+    "Tim Raines"
+   ],
+   "key": "9afbdd1534cada70",
+   "headline": "The White Sox Traded Raines to the New York Yankees for Future",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tim_Raines_%2851276088029%29_%28cropped%29.jpg/960px-Tim_Raines_%2851276088029%29_%28cropped%29.jpg",
+    "credit": "Jeffrey Hyde",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tim_Raines_(51276088029)_(cropped).jpg",
+    "alt": "American baseball player (born 1959)",
+    "source": "wikipedia",
+    "of": "Tim Raines",
+    "w": 1611,
+    "h": 1816
+   },
+   "extract": "Timothy Raines Sr., nicknamed \"Rock\", is an American professional baseball coach and former player. He played as a left fielder in Major League Baseball for six teams from 1979 to 2002 and was best known for his 13 seasons with the Montreal Expos. A seven-time All-Star, four-time stolen base champion, and National…",
+   "page": "https://en.wikipedia.org/wiki/Tim_Raines"
+  },
+  {
+   "src": "yearpage",
+   "kind": "death",
+   "year": "1993",
+   "text": "Augie Galan, 81, three-time All-Star left fielder and corner infielder who played for the Chicago Cubs, Brooklyn Dodgers, Cincinnati Reds, New York Giants and Philadelphia Athletics during 16 seasons 1934 to 1949, hitting .287 with 1,706 hits, 100 home runs and 830 RBI in 1,742 games, as well as becoming the first full-time big leaguer to make 649 plate appearances and not hit into a double play (1935), while…",
+   "links": [
+    "Augie Galan",
+    "left fielder",
+    "corner infielder"
+   ],
+   "score": 20.146,
+   "abouts": [
+    "Augie Galan",
+    "left fielder",
+    "corner infielder"
+   ],
+   "about": "Augie Galan",
+   "key": "8e33edf74a3116ca",
+   "headline": "Augie Galan, 81, Three-Time All-Star Left Fielder",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/AugieGalan1948bowman.jpg",
+    "credit": "Bowman",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:AugieGalan1948bowman.jpg",
+    "alt": "American baseball player, coach, and manager (1912–1993)",
+    "source": "wikipedia",
+    "of": "Augie Galan",
+    "w": 316,
+    "h": 386
+   },
+   "extract": "August John Galan was an American professional baseball outfielder, manager and coach. He played 16 seasons in Major League Baseball (MLB) from 1934 to 1949 for the Chicago Cubs, Brooklyn Dodgers, Cincinnati Reds, New York Giants and Philadelphia Athletics. Galan threw right-handed and began his career as a switch…",
+   "page": "https://en.wikipedia.org/wiki/Augie_Galan"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1990",
+   "text": "Managed by Clete Boyer and coached by Tony Cloninger, the Beach Explorers had registered an 11–11 record and was in fourth place when the league ceased operations on December 28, 1990.",
+   "links": [
+    "Daytona Beach Explorers"
+   ],
+   "about": "Daytona Beach Explorers",
+   "score": 45.0,
+   "abouts": [
+    "Daytona Beach Explorers"
+   ],
+   "key": "1fffe9636f1393d0",
+   "headline": "Managed by Clete Boyer and Coached by Tony Cloninger",
+   "image": null,
+   "extract": "The Daytona Beach Explorers was a baseball club that played in the Senior Professional Baseball Association in 1990. They were a replacement team when the originals Bradenton Explorers relocated to Daytona Beach, Florida, and played its games at the Jackie Robinson Ballpark.",
+   "page": "https://en.wikipedia.org/wiki/Daytona_Beach_Explorers"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1982",
+   "text": "The New York Mets trade pitcher Pat Zachry to the Los Angeles Dodgers for outfielder/pinch hitter Jorge Orta.",
+   "links": [
+    "New York Mets",
+    "Pat Zachry",
+    "Los Angeles Dodgers"
+   ],
+   "score": 25.0,
+   "abouts": [
+    "Pat Zachry",
+    "New York Mets",
+    "Los Angeles Dodgers"
+   ],
+   "about": "Pat Zachry",
+   "key": "6ff785d098210a8e",
+   "headline": "The New York Mets Trade Pitcher Pat Zachry to the Los Angeles Dodgers",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Pat_Zachry.jpg",
+    "credit": "New York Mets",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pat_Zachry.jpg",
+    "alt": "American baseball player (1952–2024)",
+    "source": "wikipedia",
+    "of": "Pat Zachry",
+    "w": 511,
+    "h": 617
+   },
+   "extract": "Patrick Paul Zachry was an American professional baseball pitcher. He pitched in Major League Baseball for the Cincinnati Reds, New York Mets, Los Angeles Dodgers, and Philadelphia Phillies from 1976 to 1985.",
+   "page": "https://en.wikipedia.org/wiki/Pat_Zachry"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1981",
+   "text": "The Toronto Blue Jays make two deals, sending left-hander Paul Mirabella to the Chicago Cubs for a player to be named later (pitcher Dave Geisel), then acquiring outfielder Hosken Powell from the Minnesota Twins for a PTBNL (first baseman Greg \"Boomer\" Wells).",
+   "links": [
+    "Toronto Blue Jays",
+    "Paul Mirabella",
+    "Chicago Cubs"
+   ],
+   "score": 10.0,
+   "abouts": [
+    "Paul Mirabella",
+    "Toronto Blue Jays",
+    "Chicago Cubs"
+   ],
+   "about": "Paul Mirabella",
+   "key": "1173c2ca92c26963",
+   "headline": "The Toronto Blue Jays Make Two Deals",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/1984_Mother%27s_Cookies_-_Paul_Mirabella.jpg",
+    "credit": "Mother's Cookies",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1984_Mother%27s_Cookies_-_Paul_Mirabella.jpg",
+    "alt": "American baseball player (born 1954)",
+    "source": "wikipedia",
+    "of": "Paul Mirabella",
+    "w": 240,
+    "h": 332
+   },
+   "extract": "Paul Thomas Mirabella is an American former professional baseball pitcher. Mirabella, who threw left-handed, played all or parts of 13 seasons in Major League Baseball (MLB) for the Texas Rangers, New York Yankees (1979), Toronto Blue Jays (1980–81), Baltimore Orioles (1983), Seattle Mariners (1984–86) and Milwaukee…",
+   "page": "https://en.wikipedia.org/wiki/Paul_Mirabella"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1973",
+   "text": "The fate of the San Diego Padres remains in limbo. Embattled, financially strapped owner C. Arnholt Smith announces that his earlier agreement to sell the five-year-old franchise to a Washington, D.C., ownership syndicate has collapsed. As a result, the team will not move to the U.S. capital in 1974, as had been expected.",
+   "links": [
+    "San Diego Padres",
+    "C. Arnholt Smith",
+    "Washington, D.C."
+   ],
+   "score": 25.0,
+   "abouts": [
+    "C. Arnholt Smith",
+    "Washington, D.C.",
+    "San Diego Padres"
+   ],
+   "about": "C. Arnholt Smith",
+   "key": "dfbdb6c66e23cf31",
+   "headline": "The Fate of the San Diego Padres Remains in Limbo. Embattled",
+   "image": null,
+   "extract": "The San Diego Padres are an American professional baseball team based in San Diego. The Padres compete in Major League Baseball (MLB) as a member club of the National League (NL) West Division. The team plays its home games at Petco Park in downtown San Diego. Founded in 1969 as an expansion franchise, the Padres…",
+   "page": "https://en.wikipedia.org/wiki/San_Diego_Padres"
+  },
+  {
+   "src": "article",
+   "kind": "event",
+   "year": "1958",
+   "text": "On December 28, 1958, Yankee Stadium hosted the 1958 NFL championship game, frequently called \"The Greatest Game Ever Played\".",
+   "links": [
+    "Yankee Stadium (1923)"
+   ],
+   "about": "Yankee Stadium (1923)",
+   "score": 50.0,
+   "abouts": [
+    "Yankee Stadium (1923)"
+   ],
+   "key": "07a461e77380f70f",
+   "headline": "Yankee Stadium Hosted the 1958 NFL Championship Game",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Yankee_Stadium_aerial_from_Blackhawk.jpg/960px-Yankee_Stadium_aerial_from_Blackhawk.jpg",
+    "credit": "Severin St. Martin",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_aerial_from_Blackhawk.jpg",
+    "alt": "Former baseball stadium in the Bronx, New York",
+    "source": "wikipedia",
+    "of": "Yankee Stadium (1923)",
+    "w": 1952,
+    "h": 1480
+   },
+   "extract": "The original Yankee Stadium was located in the Bronx in New York City. It was the home of the New York Yankees from 1923 to 2008, except for 1974–1975 when it was renovated. It hosted 6,581 Yankees regular season home games during its 85-year history. It was also the home of the New York Giants of the National…",
+   "page": "https://en.wikipedia.org/wiki/Yankee_Stadium_(1923)"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1957",
+   "text": "After a Christmas hiatus, the Redlegs make their final major trade of 1957 by sending 11-year team veteran and slugger Ted Kluszewski to the Pittsburgh Pirates for another 33-year-old first baseman, Dee Fondy. Injured for much of 1957, \"Big Klu\" is still a popular, four-time All-Star and author of 251 homers in a Cincinnati uniform.",
+   "links": [
+    "Cincinnati Redlegs",
+    "Ted Kluszewski",
+    "Pittsburgh Pirates"
+   ],
+   "score": 25.0,
+   "abouts": [
+    "Ted Kluszewski",
+    "Cincinnati Redlegs",
+    "Pittsburgh Pirates"
+   ],
+   "about": "Ted Kluszewski",
+   "key": "feeb229b4dc38864",
+   "headline": "After a Christmas Hiatus, the Redlegs Make Their Final Major Trade",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Ted_Kluszewski_1954.png",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ted_Kluszewski_1954.png",
+    "alt": "American baseball player (1924–1988)",
+    "source": "wikipedia",
+    "of": "Ted Kluszewski",
+    "w": 283,
+    "h": 402
+   },
+   "extract": "Theodore Bernard Kluszewski, nicknamed \"Big Klu\", was an American professional baseball player, best known as a power-hitting first baseman for the Cincinnati Reds teams of the 1950s. He played from 1947 through 1961 with four teams in Major League Baseball (MLB), spending 11 of those 15 seasons with the Reds, and…",
+   "page": "https://en.wikipedia.org/wiki/Ted_Kluszewski"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1950",
+   "text": "The New York Yankees release \"Old Reliable,\" veteran outfielder Tommy Henrich, 37, who won six World Series rings and was selected to five AL All-Star teams during his 11 seasons with the Bombers.",
+   "links": [
+    "New York Yankees",
+    "Tommy Henrich",
+    "World Series"
+   ],
+   "score": 50.0,
+   "abouts": [
+    "Tommy Henrich",
+    "World Series",
+    "New York Yankees"
+   ],
+   "about": "Tommy Henrich",
+   "key": "cb55a3f1c74d8efa",
+   "headline": "The New York Yankees Release \"Old Reliable,\" Veteran Outfielder Tommy",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Tommy_Henrich_1949.png",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Tommy_Henrich_1949.png",
+    "alt": "American baseball player and coach (1913–2009)",
+    "source": "wikipedia",
+    "of": "Tommy Henrich",
+    "w": 290,
+    "h": 361
+   },
+   "extract": "Thomas David Henrich, nicknamed \"the Clutch\" and \"Old Reliable\", was an American professional baseball player of German descent. He played his entire Major League Baseball career as a right fielder and first baseman for the New York Yankees. Henrich led the American League in triples twice and in runs scored once,…",
+   "page": "https://en.wikipedia.org/wiki/Tommy_Henrich"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1944",
+   "text": "Buddy Lewis, the Washington Senators' pre-war All-Star third baseman, wins the Distinguished Flying Cross for flying 392 combat missions as a transport pilot over the China Burma India Theater. Lewis interrupted his baseball career after the 1941 season to serve in the United States Army Air Force. He won't return to the Senators until July 27, 1945.",
+   "links": [
+    "Buddy Lewis",
+    "Washington Senators (1901–1960)",
+    "Major League Baseball All-Star Game"
+   ],
+   "score": 22.498435413092018,
+   "abouts": [
+    "Buddy Lewis",
+    "Major League Baseball All-Star Game",
+    "Washington Senators (1901–1960)"
+   ],
+   "about": "Buddy Lewis",
+   "key": "50996a673af8ce32",
+   "headline": "Buddy Lewis, the Washington Senators' Pre-War All-Star Third Baseman",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Buddy_Lewis_1939.jpg",
+    "credit": "Play Ball cards, published by Bowman Gum",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Buddy_Lewis_1939.jpg",
+    "alt": "American baseball player (1916-2011)",
+    "source": "wikipedia",
+    "of": "Buddy Lewis",
+    "w": 299,
+    "h": 385
+   },
+   "extract": "John Kelly Lewis, better known as Buddy Lewis, was a third baseman/right fielder in Major League Baseball who played his entire career with the Washington Senators. Lewis was born in Gastonia, North Carolina.",
+   "page": "https://en.wikipedia.org/wiki/Buddy_Lewis"
+  },
+  {
+   "src": "yearpage",
+   "kind": "event",
+   "year": "1940",
+   "text": "The National Baseball Congress, umbrella organization for U.S. semi-professional baseball, will experiment with replacing pitchers in the batting order with an early form of the designated hitter in 1941. The announcement is made by J. G. Taylor Spink, editor and publisher of The Sporting News and an advocate of a rule change that, 32 years later, will be introduced into the American League.",
+   "links": [
+    "National Baseball Congress",
+    "semi-professional sports",
+    "designated hitter"
+   ],
+   "score": 20.0,
+   "abouts": [
+    "National Baseball Congress",
+    "semi-professional sports",
+    "designated hitter"
+   ],
+   "about": "National Baseball Congress",
+   "key": "52f80c5cdd4eb87b",
+   "headline": "The National Baseball Congress",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Edgar_Martinez_1997.jpg",
+    "credit": "clare_and_ben",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edgar_Martinez_1997.jpg",
+    "alt": "Offensive position in baseball and softball",
+    "source": "wikipedia",
+    "of": "designated hitter",
+    "w": 921,
+    "h": 1285
+   },
+   "extract": "National Baseball Congress World Series or NBC World Series is an annual collegiate and semi-pro baseball tournament held in Wichita, Kansas, United States. The 2026 series is scheduled for July 23 through August 1. It will be held at Eck Stadium at Wichita State University in northeast Wichita, and the final…",
+   "page": "https://en.wikipedia.org/wiki/National_Baseball_Congress_World_Series"
+  }
+ ],
+ "wire": {
+  "count": 106,
+  "items": [
+   {
+    "year": 2015,
+    "text": "Reds trade Aroldis Chapman to the Yankees for Caleb Cotham, Rookie Davis, Tony Renda and Eric Jagielo",
+    "star": false
+   },
+   {
+    "year": 2011,
+    "text": "Athletics trade Andrew Bailey and Ryan Sweeney to the Red Sox for Josh Reddick, Raul Alcantara and Miles Head",
+    "star": false
+   },
+   {
+    "year": 1998,
+    "text": "Tigers trade Luis Gonzalez to the Diamondbacks for Karim Garcia",
+    "star": false
+   },
+   {
+    "year": 1995,
+    "text": "White Sox trade Tim Raines to the Yankees",
+    "star": true
+   },
+   {
+    "year": 1994,
+    "text": "Padres trade Derek Bell, Doug Brocail, Ricky Gutierrez, Pedro Martinez, Phil Plantier and Craig Shipley to the Astros for Ken Caminiti, Andujar Cedeno, Steve Finley, Roberto Petagine and Brian Williams",
+    "star": false
+   },
+   {
+    "year": 1993,
+    "text": "Dodgers trade Isidro Marquez to the White Sox for Ron Coomer",
+    "star": false
+   },
+   {
+    "year": 1982,
+    "text": "Mets trade Pat Zachry to the Dodgers for Jorge Orta",
+    "star": false
+   },
+   {
+    "year": 1917,
+    "text": "Braves release Ed Walsh",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 2002 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "34",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "63",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1994",
+    "note": "12 transactions"
+   }
+  ],
+  "years": [
+   1902,
+   2020
+  ]
+ },
+ "papers": [
+  {
+   "year": 1958,
+   "paper": "The Key West citizen (Key West, Fla.)",
+   "page": 8,
+   "url": "https://www.loc.gov/resource/sn83016244/1958-12-28/ed-1/?sp=8&q=baseball"
+  },
+  {
+   "year": 1957,
+   "paper": "Diario las Américas (Miami, Fla.;Miami Springs, Fla.)",
+   "page": 8,
+   "url": "https://www.loc.gov/resource/sn82001257/1957-12-28/ed-1/?sp=8&q=baseball"
+  },
+  {
+   "year": 1950,
+   "paper": "Greenbelt cooperator (Greenbelt, Md.)",
+   "page": 4,
+   "url": "https://www.loc.gov/resource/sn89061521/1950-12-28/ed-1/?sp=4&q=baseball"
+  },
+  {
+   "year": 1948,
+   "paper": "Roanoke Rapids daily herald (Roanoke Rapids, N.C.)",
+   "page": 4,
+   "url": "https://www.loc.gov/resource/sn91068749/1948-12-28/ed-1/?sp=4&q=baseball"
+  },
+  {
+   "year": 1944,
+   "paper": "The Herald-news (Wolf Point, Mont.)",
+   "page": 2,
+   "url": "https://www.loc.gov/resource/sn86075271/1944-12-28/ed-1/?sp=2&q=baseball"
+  },
+  {
+   "year": 1940,
+   "paper": "The Washington daily news (Washington, D.C.)",
+   "page": 18,
+   "url": "https://www.loc.gov/resource/sn82016181/1940-12-28/ed-1/?sp=18&q=baseball"
+  }
+ ]
+}

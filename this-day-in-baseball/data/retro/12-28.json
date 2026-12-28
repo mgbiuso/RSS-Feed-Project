@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 28,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 106,
+  "items": [
+   {
+    "year": 2015,
+    "text": "Reds trade Aroldis Chapman to the Yankees for Caleb Cotham, Rookie Davis, Tony Renda and Eric Jagielo",
+    "star": false
+   },
+   {
+    "year": 2011,
+    "text": "Athletics trade Andrew Bailey and Ryan Sweeney to the Red Sox for Josh Reddick, Raul Alcantara and Miles Head",
+    "star": false
+   },
+   {
+    "year": 1998,
+    "text": "Tigers trade Luis Gonzalez to the Diamondbacks for Karim Garcia",
+    "star": false
+   },
+   {
+    "year": 1995,
+    "text": "White Sox trade Tim Raines to the Yankees",
+    "star": true
+   },
+   {
+    "year": 1994,
+    "text": "Padres trade Derek Bell, Doug Brocail, Ricky Gutierrez, Pedro Martinez, Phil Plantier and Craig Shipley to the Astros for Ken Caminiti, Andujar Cedeno, Steve Finley, Roberto Petagine and Brian Williams",
+    "star": false
+   },
+   {
+    "year": 1993,
+    "text": "Dodgers trade Isidro Marquez to the White Sox for Ron Coomer",
+    "star": false
+   },
+   {
+    "year": 1982,
+    "text": "Mets trade Pat Zachry to the Dodgers for Jorge Orta",
+    "star": false
+   },
+   {
+    "year": 1917,
+    "text": "Braves release Ed Walsh",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "2",
+    "note": "most in 2002 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "34",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "63",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "1994",
+    "note": "12 transactions"
+   }
+  ],
+  "years": [
+   1902,
+   2020
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
