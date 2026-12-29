@@ -1,0 +1,96 @@
+{
+ "month": 12,
+ "day": 29,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 101,
+  "items": [
+   {
+    "year": 2020,
+    "text": "Padres trade Owen Caissie, Yeison Santana, Zach Davies, Reginald Preciado and Ismael Mena to the Cubs for Victor Caratini and Yu Darvish",
+    "star": false
+   },
+   {
+    "year": 2020,
+    "text": "Padres trade Cole Wilcox, Blake Hunt, Luis Patino and Francisco Mejia to the Rays for Blake Snell",
+    "star": false
+   },
+   {
+    "year": 1995,
+    "text": "Rickey Henderson signs with the Padres",
+    "star": true
+   },
+   {
+    "year": 1987,
+    "text": "Jack Morris signs with the Tigers",
+    "star": true
+   },
+   {
+    "year": 1960,
+    "text": "Athletics trade cash and Marty Kutyna to the Senators for Haywood Sullivan",
+    "star": false
+   },
+   {
+    "year": 1947,
+    "text": "Senators release Rick Ferrell",
+    "star": true
+   },
+   {
+    "year": 1938,
+    "text": "Braves buy Al Simmons from the Senators",
+    "star": true
+   },
+   {
+    "year": 1919,
+    "text": "Senators trade Mike Menosky, Harry Harper and Eddie Foster to the Red Sox for Braggo Roth and Red Shannon",
+    "star": false
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "1",
+    "note": "most in 2014 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "30",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "60",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2020",
+    "note": "25 transactions"
+   }
+  ],
+  "years": [
+   1911,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
