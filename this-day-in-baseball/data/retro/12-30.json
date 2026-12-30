@@ -1,0 +1,91 @@
+{
+ "month": 12,
+ "day": 30,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 88,
+  "items": [
+   {
+    "year": 2018,
+    "text": "Padres trade Clayton Richard and cash to the Blue Jays for Connor Panas",
+    "star": false
+   },
+   {
+    "year": 2014,
+    "text": "Padres trade Seth Smith to the Mariners for Brandon Maurer",
+    "star": false
+   },
+   {
+    "year": 1990,
+    "text": "Dodgers trade cash and Jim Poole to the Rangers for Steve Allen and Dave Lynch",
+    "star": false
+   },
+   {
+    "year": 1958,
+    "text": "Dodgers release Pee Wee Reese",
+    "star": true
+   },
+   {
+    "year": 1955,
+    "text": "Tigers trade cash and Leo Cristante to the Dodgers for Pete Wojey",
+    "star": false
+   },
+   {
+    "year": 1943,
+    "text": "Pirates trade cash and Babe Phelps to the Phillies for Babe Dahlgren",
+    "star": false
+   },
+   {
+    "year": 1940,
+    "text": "Reds trade cash and Don Lang to the Yankees for Monte Pearson",
+    "star": false
+   },
+   {
+    "year": 1925,
+    "text": "Phillies trade Jimmy Ring to the Giants for Jack Bentley and Wayland Dean",
+    "star": false
+   }
+  ],
+  "summary": [
+   {
+    "label": "Trades made",
+    "value": "25",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "53",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2002",
+    "note": "5 transactions"
+   }
+  ],
+  "years": [
+   1925,
+   2019
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
