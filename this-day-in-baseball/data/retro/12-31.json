@@ -1,0 +1,91 @@
+{
+ "month": 12,
+ "day": 31,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 88,
+  "items": [
+   {
+    "year": 2014,
+    "text": "Phillies trade Marlon Byrd and cash to the Reds for Ben Lively",
+    "star": false
+   },
+   {
+    "year": 2011,
+    "text": "White Sox trade Carlos Quentin to the Padres for Simon Castro and Pedro Hernandez",
+    "star": false
+   },
+   {
+    "year": 2008,
+    "text": "Cubs trade Mark DeRosa to the Indians for Jeff Stevens, Chris Archer and John Gaub",
+    "star": false
+   },
+   {
+    "year": 2002,
+    "text": "Fred McGriff signs with the Dodgers",
+    "star": true
+   },
+   {
+    "year": 1974,
+    "text": "Catfish Hunter signs with the Yankees",
+    "star": true
+   },
+   {
+    "year": 1966,
+    "text": "Braves trade Eddie Mathews and Arnold Umbach to the Astros for Dave Nicholson and Bob Bruce",
+    "star": true
+   },
+   {
+    "year": 1920,
+    "text": "Senators trade Braggo Roth to the Yankees for Duffy Lewis and George Mogridge",
+    "star": false
+   },
+   {
+    "year": 1916,
+    "text": "White Sox release Ed Walsh",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Trades made",
+    "value": "30",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "43",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2008",
+    "note": "8 transactions"
+   }
+  ],
+  "years": [
+   1906,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ }
+}
