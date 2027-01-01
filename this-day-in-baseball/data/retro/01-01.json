@@ -1,0 +1,97 @@
+{
+ "month": 1,
+ "day": 1,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 67,
+  "items": [
+   {
+    "year": 2021,
+    "text": "Andrew Bellatti signs with the Marlins",
+    "star": false
+   },
+   {
+    "year": 2021,
+    "text": "Andy Burns signs with the Dodgers",
+    "star": false
+   },
+   {
+    "year": 2019,
+    "text": "Randall Delgado signs with the White Sox",
+    "star": false
+   },
+   {
+    "year": 2019,
+    "text": "Yusei Kikuchi signs with the Mariners",
+    "star": false
+   },
+   {
+    "year": 2015,
+    "text": "Braves trade David Carpenter and Chasen Shreve to the Yankees for Manny Banuelos",
+    "star": false
+   },
+   {
+    "year": 2012,
+    "text": "White Sox trade Jason Frasor to the Blue Jays for Myles Jaye and Daniel Webb",
+    "star": false
+   },
+   {
+    "year": 1927,
+    "text": "Dodgers release Zack Wheat",
+    "star": true
+   },
+   {
+    "year": 1894,
+    "text": "Orioles trade Billy Shindle and George Treadway to the Dodgers for Dan Brouthers and Willie Keeler",
+    "star": true
+   }
+  ],
+  "summary": [
+   {
+    "label": "Players granted free agency",
+    "value": "1",
+    "note": "most in 1991 (1)"
+   },
+   {
+    "label": "Trades made",
+    "value": "13",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "45",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2021",
+    "note": "17 transactions"
+   }
+  ],
+  "years": [
+   1889,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2027 regular-season games are not in Retrosheet yet, so 2027 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
