@@ -1,0 +1,92 @@
+{
+ "month": 1,
+ "day": 2,
+ "games": 0,
+ "items": [],
+ "records": [],
+ "nohitters": [],
+ "wire": {
+  "count": 109,
+  "items": [
+   {
+    "year": 2021,
+    "text": "Nick Martini signs with the Cubs",
+    "star": false
+   },
+   {
+    "year": 2020,
+    "text": "Kevin Plawecki signs with the Red Sox",
+    "star": false
+   },
+   {
+    "year": 2020,
+    "text": "Christian Bethancourt signs with the Phillies",
+    "star": false
+   },
+   {
+    "year": 2019,
+    "text": "Nelson Cruz signs with the Twins",
+    "star": false
+   },
+   {
+    "year": 2019,
+    "text": "Rob Wooten signs with the Reds",
+    "star": false
+   },
+   {
+    "year": 2002,
+    "text": "Blue Jays trade Mike Kremblas to the Athletics for Tom Wilson",
+    "star": false
+   },
+   {
+    "year": 1965,
+    "text": "Tigers trade Dick Egan to the Cardinals for Glen Hobbie and Bob Lipski",
+    "star": false
+   },
+   {
+    "year": 1908,
+    "text": "Red Sox trade Al Shaw to the White Sox for Ed McFarland",
+    "star": false
+   }
+  ],
+  "summary": [
+   {
+    "label": "Trades made",
+    "value": "16",
+    "note": "players moved"
+   },
+   {
+    "label": "Signings",
+    "value": "78",
+    "note": "free agents and amateurs"
+   },
+   {
+    "label": "Busiest year",
+    "value": "2002",
+    "note": "11 transactions"
+   }
+  ],
+  "years": [
+   1908,
+   2021
+  ]
+ },
+ "people": {
+  "debuts": [],
+  "farewells": [],
+  "debutCount": 0,
+  "farewellCount": 0,
+  "hofDebuts": 0,
+  "managerDebuts": []
+ },
+ "ejections": {
+  "count": 0,
+  "managers": 0,
+  "items": []
+ },
+ "feats": {
+  "count": 0,
+  "items": []
+ },
+ "note": "2027 regular-season games are not in Retrosheet yet, so 2027 here is postseason only, taken from Wikipedia's box scores. Retrosheet adds the full season after it ends."
+}
